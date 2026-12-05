@@ -1,0 +1,1219 @@
+===== Vitamin log export =====
+exported  : 2026-12-05T13:18:29Z
+app       : 1.1.9 (versionCode 115000), flavor oss, release, package tkm.vitamin.vpn
+core      : RawlineCore 407a68a5d0053a70011c7baca604dc8f8686ae04 (versions: the "core:" line of core.log)
+android   : 16 (SDK 36), security patch 2026-10-01
+device    : Xiaomi 2412DPC0AG
+abi       : installed arm64-v8a; supported arm64-v8a
+service   : stopped, mode vpn, profile type autoselector
+settings  : vpn_mtu=1500, vpn_ipv6=false, enable_tun_routing=false, disable_private_range_bypass=false, domain_strategy=, outbound_domain_strategy=, fakedns=false, enable_dns_routing=true, use_dns_object=false, enable_stats=true, log_level=debug, xray_log_level=debug, mux_default_on=false, xray_mux_default_on=false, fragment_default_on=false, fragment_implementation=built-in, tls_tricks_default_on=false, utlsFingerprint=, net_use_proxy=false, enable_warp=false, current_route_id=1, proxyApps=, bypassMode=, meteredNetwork=, allowAppsBypassVpn=
+redaction : on (best effort: review before sharing)
+
+===== core.log =====
+2026/12/05 16:17:39 [Info] core: sing-box v1.15.0-alpha.13, xray 26.11.9, go1.27.0, android/arm64
+2026/12/05 16:17:39 [Debug] [DefaultNetworkListener$Callback] DefaultNetworkListener onAvailable enter network=574 thread=DefaultNetworkListener
+2026/12/05 16:17:39 [Info] [DefaultNetworkListener$networkActor$1] DefaultNetworkListener Put network=574 listeners=1 elapsed=0ms thread=DefaultNetworkListener
+2026/12/05 16:17:39 [Debug] [DefaultNetworkListener$Callback] DefaultNetworkListener onCapabilitiesChanged enter network=574 thread=DefaultNetworkListener
+2026/12/05 16:17:39 [Debug] [DefaultNetworkListener$networkActor$1] DefaultNetworkListener Update network=574 listeners=1 elapsed=0ms thread=DefaultNetworkListener
+2026/12/05 16:17:57 [Info] [SubscriptionLinks] [Subscription] the list came from the provider
+2026/12/05 16:17:57 [Info] [SubscriptionLinks] [Subscription] 7 links, version 1
+2026/12/05 16:17:57 [Info] [SubscriptionFetch] >>>>>>>> Запрос подписки: Подписка
+2026/12/05 16:17:57 [Info] [SubscriptionQueue] Обновление подписки уже в очереди: Подписка
+2026/12/05 16:17:57 [Info] [SubscriptionScheduler] Автообновление: выполняется Подписка
+2026/12/05 16:17:57 [Info] [SubscriptionQueue] Обновление подписки уже в очереди: Подписка
+2026/12/05 16:18:00 [Info] [SubscriptionFetch] <<<<<<<< Запрос подписки завершён: Подписка
+2026/12/05 16:18:00 [Info] [SubscriptionFetch] Интервал обновления от сервера подписки: 12 ч
+2026/12/05 16:18:00 [Info] [SubscriptionFetch] >>>>>>>> Запрос подписки: Подписка
+2026/12/05 16:18:02 [Info] [SubscriptionFetch] <<<<<<<< Запрос подписки завершён: Подписка
+2026/12/05 16:18:02 [Info] [SubscriptionFetch] Интервал обновления от сервера подписки: 12 ч
+2026/12/05 16:18:02 [Info] [SubscriptionFetch] >>>>>>>> Запрос подписки: Подписка
+2026/12/05 16:18:03 [Info] [SubscriptionFetch] <<<<<<<< Запрос подписки завершён: Подписка
+2026/12/05 16:18:03 [Info] [SubscriptionFetch] Интервал обновления от сервера подписки: 12 ч
+2026/12/05 16:18:03 [Info] [SubscriptionFetch] >>>>>>>> Запрос подписки: Подписка
+2026/12/05 16:18:05 [Info] [SubscriptionFetch] <<<<<<<< Запрос подписки завершён: Подписка
+2026/12/05 16:18:05 [Info] [SubscriptionFetch] Интервал обновления от сервера подписки: 12 ч
+2026/12/05 16:18:05 [Info] [SubscriptionFetch] >>>>>>>> Запрос подписки: Подписка
+2026/12/05 16:18:06 [Info] [SubscriptionFetch] <<<<<<<< Запрос подписки завершён: Подписка
+2026/12/05 16:18:06 [Info] [SubscriptionFetch] Интервал обновления от сервера подписки: 12 ч
+2026/12/05 16:18:06 [Info] [SubscriptionFetch] >>>>>>>> Запрос подписки: Подписка
+2026/12/05 16:18:08 [Info] [SubscriptionFetch] <<<<<<<< Запрос подписки завершён: Подписка
+2026/12/05 16:18:08 [Info] [SubscriptionFetch] Интервал обновления от сервера подписки: 12 ч
+2026/12/05 16:18:08 [Info] [SubscriptionFetch] >>>>>>>> Запрос подписки: Подписка
+2026/12/05 16:18:09 [Info] [SubscriptionFetch] <<<<<<<< Запрос подписки завершён: Подписка
+2026/12/05 16:18:09 [Info] [SubscriptionFetch] Интервал обновления от сервера подписки: 12 ч
+2026/12/05 16:18:09 [Info] [SubscriptionRefresh] >>>>>>>> Обработка данных подписки…
+2026/12/05 16:18:09 [Info] [SubscriptionRefresh] >>>>>>>> Обработка завершена, применяем…
+2026/12/05 16:18:09 [Info] [SubscriptionRefresh] <<<<<<<< Изменения Подписка:
+
+Добавлено профилей: 182
+[+] [VLESS (Xray)] @LexaVercelbot 🇪🇺 C-1 #1
+[+] [VLESS (Xray)] @LexaVercelbot 🇳🇱 C-1 #2
+[+] [VLESS (Xray)] @LexaVercelbot 🇫🇷 C-1 #3
+[+] [VLESS (Xray)] @LexaVercelbot 🇵🇱 C-1 #4
+[+] [VLESS (Xray)] @LexaVercelbot 🇺🇸 C-1 #5
+[+] [VLESS (Xray)] @LexaVercelbot 🇪🇺 C-1 #6
+[+] [VLESS] @LexaVercelbot 🇸🇴 C-1 #7
+[+] [VLESS] @LexaVercelbot 🇸🇴 C-1 #8
+[+] [VLESS (Xray)] @LexaVercelbot 🇸🇴 C-1 #9
+[+] [VLESS (Xray)] @LexaVercelbot 🇸🇴 C-1 #10
+[+] [VLESS (Xray)] 🇵🇱 @LexaVercelbot C-1 №1
+[+] [VLESS (Xray)] 🇫🇷 @LexaVercelbot C-1 №2
+[+] [VLESS (Xray)] 🇫🇷 @LexaVercelbot C-1 №3
+[+] [VLESS (Xray)] 🇩🇪 @LexaVercelbot C-1 №4
+[+] [VLESS (Xray)] 🇫🇷 @LexaVercelbot C-1 №5
+[+] [VLESS (Xray)] 🇫🇷 @LexaVercelbot C-1 №6
+[+] [VLESS (Xray)] 🇵🇱 @LexaVercelbot C-1 №7
+[+] [VLESS (Xray)] 🇵🇱 @LexaVercelbot C-1 №8
+[+] [VLESS (Xray)] 🇵🇱 @LexaVercelbot C-1 №9
+[+] [VLESS (Xray)] 🇩🇪 @LexaVercelbot C-1 №10
+[+] [VLESS] 🇫🇮 @LexaVercelbot C-1 #1
+[+] [Hysteria 2] 🇫🇮 @LexaVercelbot C-1 #2
+[+] [VLESS] 🇳🇱 @LexaVercelbot C-1 #3
+[+] [VLESS] 🇸🇪 @LexaVercelbot C-1 #4
+[+] [Hysteria 2] 🇸🇪 @LexaVercelbot C-1 #5
+[+] [VLESS] @LexaVercelbot 🇫🇲 C-1 #1
+[+] [VLESS (Xray)] @LexaVercelbot 🇫🇲 C-1 #2
+[+] [VLESS (Xray)] @LexaVercelbot 🇫🇲 C-1 #3
+[+] [VLESS (Xray)] @LexaVercelbot 🇫🇲 C-1 #4
+[+] [VLESS (Xray)] @LexaVercelbot 🇫🇲 C-1 #5
+[+] [VLESS] @LexaVercelbot 🇪🇪 C-1 #6
+[+] [VLESS (Xray)] @LexaVercelbot 🇪🇺 C-1 #7
+[+] [VLESS (Xray)] @LexaVercelbot 🇪🇺 C-1 #8
+[+] [VLESS (Xray)] @LexaVercelbot 🇪🇺 C-1 #9
+[+] [VLESS (Xray)] @LexaVercelbot 🇪🇺 C-1 #10
+[+] [VLESS (Xray)] @LexaVercelbot 🇪🇺 C-1 #11
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #12
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #13
+[+] [VLESS] @LexaVercelbot C-1 #14
+[+] [VLESS] @LexaVercelbot C-1 #15
+[+] [VLESS] @LexaVercelbot C-1 #16
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #17
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #18
+[+] [VLESS] @LexaVercelbot C-1 #19
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #20
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #21
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #22
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #23
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #24
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #25
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #26
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #27
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #28
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #29
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #30
+[+] [VLESS] @LexaVercelbot C-1 #31
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #32
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #33
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #34
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #35
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #36
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #37
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #38
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #39
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #40
+[+] [VLESS] @LexaVercelbot C-1 #41
+[+] [VLESS] @LexaVercelbot C-1 #42
+[+] [VLESS] @LexaVercelbot C-1 #43
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #44
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #45
+[+] [VLESS (Xray)] @LexaVercelbot C-1 #46
+[+] [VLESS (Xray)] @LexaVercelbot 🇬🇧 C-1 #47
+[+] [VLESS] @LexaVercelbot 🇪🇺 C-1 #48
+[+] [VLESS] @LexaVercelbot 🇪🇺 C-1 #49
+[+] [VLESS] @LexaVercelbot 🇪🇺 C-1 #50
+[+] [VLESS (Xray)] @LexaVercelbot 🇪🇺 C-1 #51
+[+] [VLESS (Xray)] @LexaVercelbot 🇪🇺 C-1 #52
+[+] [VLESS (Xray)] @LexaVercelbot 🇫🇷 C-1 #53
+[+] [VLESS (Xray)] @LexaVercelbot 🇪🇺 C-1 #54
+[+] [VLESS (Xray)] @LexaVercelbot 🇪🇺 C-1 #55
+[+] [VLESS (Xray)] @LexaVercelbot 🇪🇺 C-1 #56
+[+] [VLESS (Xray)] @LexaVercelbot 🇸🇴 C-1 #1
+[+] [VLESS (Xray)] @LexaVercelbot 🇸🇴 C-1 #2
+[+] [Hysteria 2] 🌐 @LexaVercelbot C-1 №1
+[+] [Hysteria 2] 🇳🇱 @LexaVercelbot C-1 №2
+[+] [Hysteria 2] 🇵🇱 @LexaVercelbot C-1 №3
+[+] [Hysteria 2] 🇵🇱 @LexaVercelbot C-1 №4
+[+] [Hysteria 2] 🇫🇮 @LexaVercelbot C-1 №5
+[+] [Hysteria 2] 🇳🇱 @LexaVercelbot C-1 №6
+[+] [Hysteria 2] 🇫🇮 @LexaVercelbot C-1 №7
+[+] [Hysteria 2] 🇫🇮 @LexaVercelbot C-1 №8
+[+] [Hysteria 2] 🇵🇱 @LexaVercelbot C-1 №9
+[+] [VLESS] 🇫🇮 @LexaVercelbot C-1 №10
+[+] [VLESS] 🇫🇮 @LexaVercelbot C-1 №11
+[+] [VLESS] 🇫🇮 @LexaVercelbot C-1 №12
+[+] [VLESS] 🇫🇮 @LexaVercelbot C-1 №13
+[+] [VLESS] 🇳🇱 @LexaVercelbot C-1 №14
+[+] [VLESS] 🇳🇱 @LexaVercelbot C-1 №15
+[+] [VLESS] 🇵🇱 @LexaVercelbot C-1 №16
+[+] [VLESS] 🇵🇱 @LexaVercelbot C-1 №17
+[+] [VLESS] 🇵🇱 @LexaVercelbot C-1 №18
+[+] [VLESS (Xray)] 🇫🇮 @LexaVercelbot C-1 №19
+[+] [VLESS] 🇫🇮 @LexaVercelbot C-1 №20
+[+] [Hysteria 2] 🇫🇮 @LexaVercelbot C-1 №21
+[+] [Hysteria 2] 🇫🇮 @LexaVercelbot C-1 №22
+[+] [VLESS] 🇫🇮 @LexaVercelbot C-1 №23
+[+] [VLESS (Xray)] 🇳🇱 @LexaVercelbot C-1 №24
+[+] [VLESS] 🇳🇱 @LexaVercelbot C-1 №25
+[+] [Hysteria 2] 🇳🇱 @LexaVercelbot C-1 №26
+[+] [Hysteria 2] 🇳🇱 @LexaVercelbot C-1 №27
+[+] [VLESS] 🇳🇱 @LexaVercelbot C-1 №28
+[+] [VLESS (Xray)] 🇸🇪 @LexaVercelbot C-1 №29
+[+] [VLESS] 🇸🇪 @LexaVercelbot C-1 №30
+[+] [Hysteria 2] 🇸🇪 @LexaVercelbot C-1 №31
+[+] [Hysteria 2] 🇸🇪 @LexaVercelbot C-1 №32
+[+] [VLESS] 🇸🇪 @LexaVercelbot C-1 №33
+[+] [Hysteria 2] 🌐 @LexaVercelbot C-1 №34
+[+] [VLESS] 🇦🇹 @LexaVercelbot C-1 №35
+[+] [Hysteria 2] 🇩🇪 @LexaVercelbot C-1 №36
+[+] [Hysteria 2] 🇩🇪 @LexaVercelbot C-1 №37
+[+] [Hysteria 2] 🇩🇪 @LexaVercelbot C-1 №38
+[+] [Hysteria 2] 🇩🇪 @LexaVercelbot C-1 №39
+[+] [Hysteria 2] 🇩🇪 @LexaVercelbot C-1 №40
+[+] [VLESS] 🇩🇪 @LexaVercelbot C-1 №41
+[+] [Hysteria 2] 🇩🇪 @LexaVercelbot C-1 №42
+[+] [VLESS] 🇩🇪 @LexaVercelbot C-1 №43
+[+] [VLESS] 🇩🇪 @LexaVercelbot C-1 №44
+[+] [VLESS] 🇩🇪 @LexaVercelbot C-1 №45
+[+] [VLESS] 🇩🇪 @LexaVercelbot C-1 №46
+[+] [VLESS] 🇩🇪 @LexaVercelbot C-1 №47
+[+] [VLESS] 🇮🇳 @LexaVercelbot C-1 №48
+[+] [VLESS] 🇰🇿 @LexaVercelbot C-1 №49
+[+] [Hysteria 2] 🌐 @LexaVercelbot C-1 №50
+[+] [VLESS] 🇨🇳 @LexaVercelbot C-1 №51
+[+] [Hysteria 2] 🌐 @LexaVercelbot C-1 №52
+[+] [VLESS] 🇲🇩 @LexaVercelbot C-1 №53
+[+] [Hysteria 2] 🇳🇱 @LexaVercelbot C-1 №54
+[+] [Hysteria 2] 🇳🇱 @LexaVercelbot C-1 №55
+[+] [Hysteria 2] 🇳🇱 @LexaVercelbot C-1 №56
+[+] [VLESS] 🇳🇱 @LexaVercelbot C-1 №57
+[+] [VLESS] 🇳🇱 @LexaVercelbot C-1 №58
+[+] [VLESS] 🇳🇱 @LexaVercelbot C-1 №59
+[+] [Hysteria 2] 🇵🇱 @LexaVercelbot C-1 №60
+[+] [Hysteria 2] 🇵🇱 @LexaVercelbot C-1 №61
+[+] [Hysteria 2] 🇵🇱 @LexaVercelbot C-1 №62
+[+] [Hysteria 2] 🇵🇱 @LexaVercelbot C-1 №63
+[+] [Hysteria 2] 🇵🇱 @LexaVercelbot C-1 №64
+[+] [VLESS] 🇵🇱 @LexaVercelbot C-1 №65
+[+] [VLESS] 🇵🇱 @LexaVercelbot C-1 №66
+[+] [VLESS] 🇵🇱 @LexaVercelbot C-1 №67
+[+] [VLESS] 🇵🇱 @LexaVercelbot C-1 №68
+[+] [VLESS] 🇵🇱 @LexaVercelbot C-1 №69
+[+] [Hysteria 2] 🌐 @LexaVercelbot C-1 №70
+[+] [Hysteria 2] 🇺🇸 @LexaVercelbot C-1 №71
+[+] [VLESS] 🇺🇸 @LexaVercelbot C-1 №72
+[+] [VLESS] 🇺🇸 @LexaVercelbot C-1 №73
+[+] [Hysteria 2] 🌐 @LexaVercelbot C-1 №74
+[+] [Hysteria 2] 🇹🇷 @LexaVercelbot C-1 №75
+[+] [Hysteria 2] 🇹🇷 @LexaVercelbot C-1 №76
+[+] [Hysteria 2] 🇹🇷 @LexaVercelbot C-1 №77
+[+] [VLESS] 🇹🇷 @LexaVercelbot C-1 №78
+[+] [VLESS] 🇹🇷 @LexaVercelbot C-1 №79
+[+] [VLESS] 🇹🇷 @LexaVercelbot C-1 №80
+[+] [VLESS] 🇹🇷 @LexaVercelbot C-1 №81
+[+] [Hysteria 2] 🇫🇮 @LexaVercelbot C-1 №82
+[+] [Hysteria 2] 🇫🇮 @LexaVercelbot C-1 №83
+[+] [Hysteria 2] 🇫🇮 @LexaVercelbot C-1 №84
+[+] [VLESS] 🇫🇮 @LexaVercelbot C-1 №85
+[+] [VLESS] 🇫🇮 @LexaVercelbot C-1 №86
+[+] [VLESS] 🇫🇮 @LexaVercelbot C-1 №87
+[+] [Hysteria 2] 🌐 @LexaVercelbot C-1 №88
+[+] [Hysteria 2] 🇸🇪 @LexaVercelbot C-1 №89
+[+] [Hysteria 2] 🇸🇪 @LexaVercelbot C-1 №90
+[+] [Hysteria 2] 🇸🇪 @LexaVercelbot C-1 №91
+[+] [VLESS] 🇸🇪 @LexaVercelbot C-1 №92
+[+] [VLESS] 🇸🇪 @LexaVercelbot C-1 №93
+[+] [VLESS] 🇸🇪 @LexaVercelbot C-1 №94
+[+] [VLESS] 🇸🇪 @LexaVercelbot C-1 №95
+[+] [Hysteria 2] 🇯🇵 @LexaVercelbot C-1 №96
+[+] [VLESS] 🇯🇵 @LexaVercelbot C-1 №97
+[+] [VLESS (Xray)] @LexaVercelbot 🇸🇴 C-1 #1
+[+] [VLESS (Xray)] @LexaVercelbot 🇸🇴 C-1 #2
+
+Обновлено профилей: 0
+
+Удалено профилей: 0
+
+2026/12/05 16:18:09 [Info] [BuiltInSubscription$ensureAutoSelector$2$1] [Subscription] the auto selector was added to the built-in subscription
+
+
+===== core.log.prev (previous service session) =====
+2026/12/05 16:17:39 [Debug] [DefaultNetworkListener$Callback] DefaultNetworkListener onAvailable enter network=574 thread=DefaultNetworkListener
+2026/12/05 16:17:39 [Info] [DefaultNetworkListener$networkActor$1] DefaultNetworkListener Put network=574 listeners=1 elapsed=0ms thread=DefaultNetworkListener
+2026/12/05 16:17:39 [Debug] [DefaultNetworkListener$Callback] DefaultNetworkListener onCapabilitiesChanged enter network=574 thread=DefaultNetworkListener
+2026/12/05 16:17:39 [Debug] [DefaultNetworkListener$networkActor$1] DefaultNetworkListener Update network=574 listeners=1 elapsed=0ms thread=DefaultNetworkListener
+
+
+===== logcat (this app, last 2000 lines) =====
+--------- beginning of main
+12-05 16:17:34.455 31021 31021 W profman : type=1400 audit(0.0:1197361): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=570 scontext=u:r:profman:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0 app=tkm.vitamin.vpn
+12-05 16:17:34.455 31021 31021 W profman : type=1400 audit(0.0:1197362): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=570 scontext=u:r:profman:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0 app=tkm.vitamin.vpn
+12-05 16:17:34.462 31021 31021 W libc    : Access denied finding property "persist.vendor.track.malloc.enable"
+12-05 16:17:34.462 31021 31021 W libc    : Access denied finding property "persist.vendor.fd.monitor.enable"
+12-05 16:17:34.780 31021 31021 W profman : profman took 315.468ms
+12-05 16:17:38.704 28462 28462 I tkm.vitamin.vpn: Using generational CollectorTypeCMC GC.
+12-05 16:17:38.714 28462 28462 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+--------- beginning of system
+12-05 16:17:38.724 28462 28462 I ActivityThread: Current dynamic renderEngine type=0
+12-05 16:17:38.797 28462 32039 D MiuiDownscaleImpl: set override inverted scale : 1.0
+12-05 16:17:38.798 28462 28462 I RENDER_TURBO: onActivityThreadCreate not in white list, pkg=tkm.vitamin.vpn, type=rodin
+12-05 16:17:38.804 28462 28462 D ActivityThread: setEmbeddedParam packageName=tkm.vitamin.vpn processName=tkm.vitamin.vpn isEmbedded=false isIsolated=false
+12-05 16:17:38.805 28462 28462 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-05 16:17:38.805 28462 28462 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-05 16:17:38.808 28462 28462 D nativeloader: Configuring clns-10 for other apk /data/app/~~qFPnWH98-KBQOnx10vGevQ==/tkm.vitamin.vpn-lmF6iOimUBFzn5VluBxd0g==/base.apk. target_sdk_version=35, uses_libraries=, library_path=<redacted>, permitted_path=<redacted>
+12-05 16:17:38.809 28462 28462 D CompatChangeReporter: Compat change id reported: 202956589; UID 10689; state: ENABLED
+12-05 16:17:38.811 28462 28462 I tkm.vitamin.vpn: AssetManager2(0xb4000072e80bad58) locale list changing from [] to [ru-RU]
+12-05 16:17:38.812 28462 28462 E MiuiPreloadClassImpl: invoke error.
+12-05 16:17:38.812 28462 28462 D HWUI    : [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-05 16:17:38.812 28462 28462 D HWUI    : [HWUI] EnhanceVkPipelineCache is enabled
+12-05 16:17:38.812 28462 28462 D HWUI    : [HWUI] Flag ddre enabled
+12-05 16:17:38.813 28462 28462 V GraphicsEnvironment: Currently set values for:
+12-05 16:17:38.813 28462 28462 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[com.android.angle, com.linecorp.b612.android, com.campmobile.snow, com.google.android.apps.tachyon]
+12-05 16:17:38.813 28462 28462 V GraphicsEnvironment:   angle_gl_driver_selection_values=[angle, native, native, native]
+12-05 16:17:38.813 28462 28462 V GraphicsEnvironment: tkm.vitamin.vpn is not listed in per-application setting
+12-05 16:17:38.813 28462 28462 V GraphicsEnvironment: ANGLE allowlist from config: 
+12-05 16:17:38.813 28462 28462 V GraphicsEnvironment: tkm.vitamin.vpn is not listed in ANGLE allowlist or settings, returning default
+12-05 16:17:38.813 28462 28462 V GraphicsEnvironment: App is not on the allowlist for updatable production driver.
+12-05 16:17:38.813 28462 28462 D ActivityThread: useGrowthLimitOutExpendMethod invoke error.
+12-05 16:17:38.830 28462 28462 D ResMonitorStub: The current process type is: third_party_app, process name is: tkm.vitamin.vpn
+12-05 16:17:38.832 28462 32045 D MiuiMonitorThread: Shared singleton Thread for stability monitor start
+12-05 16:17:38.840 28462 32045 I ActivityThread: TrafficStats init done
+12-05 16:17:38.844 28462 32045 I ForceDarkHelperStubImpl: initialize for tkm.vitamin.vpn , ForceDarkAppConfig: null
+12-05 16:17:38.844 28462 32039 D AppScoutStateMachine: 28462-ScoutStateMachinecreated
+12-05 16:17:38.845 28462 32045 D nativeloader: Load libforcedarkimpl.so using system ns (caller=/system_ext/framework/miui-framework.jar): ok
+12-05 16:17:38.846 28462 32045 D HWUI    : JNI_OnLoad success
+12-05 16:17:38.846 28462 32045 I MiuiForceDarkConfig: setConfig density:3.250000, mainRule:0, secondaryRule:0, tertiaryRule:0
+12-05 16:17:38.860 28462 32045 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-05 16:17:38.863 28462 32045 I ActivityThread: Miui Feature Init done
+12-05 16:17:39.005 28462 32093 D CompatChangeReporter: Compat change id reported: 312399441; UID 10689; state: ENABLED
+12-05 16:17:39.005 28462 28462 D HWUI    : [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-05 16:17:39.005 28462 28462 D HWUI    : [HWUI] EnhanceVkPipelineCache is enabled
+12-05 16:17:39.005 28462 28462 D HWUI    : [HWUI] Flag ddre enabled
+12-05 16:17:39.005 28462 28462 D tkm.vitamin.vpn: blurUtils, initBackgroundBlurMinInterval processName(tkm.vitamin.vpn), inWhiteLists(0)
+12-05 16:17:39.008 28462 28462 I tkm.vitamin.vpn: AssetManager2(0xb4000072e80bdf58) locale list changing from [] to [ru-RU]
+12-05 16:17:39.009 28462 32097 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-05 16:17:39.012 28462 28462 I tkm.vitamin.vpn: AssetManager2(0xb4000072e80bebd8) locale list changing from [] to [ru-RU]
+12-05 16:17:39.013 28462 28462 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-05 16:17:39.013 28462 28462 I tkm.vitamin.vpn: AssetManager2(0xb4000072e80c1ab8) locale list changing from [] to [ru-RU]
+12-05 16:17:39.014 28462 28462 I tkm.vitamin.vpn: AssetManager2(0xb4000072e80c1158) locale list changing from [] to [ru-RU]
+12-05 16:17:39.023 28462 28462 D CompatChangeReporter: Compat change id reported: 279646685; UID 10689; state: ENABLED
+12-05 16:17:39.024 28462 28462 D CompatChangeReporter: Compat change id reported: 309578419; UID 10689; state: ENABLED
+12-05 16:17:39.024 28462 28462 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+12-05 16:17:39.026 28462 28462 D DecorView: updateFreeformOutlineFromActivity, inFreeform=false,inFreeformWindowMode=false
+12-05 16:17:39.027 28462 28462 D WmSystemUiDebug: set navigation bar color,Alpha=0.0, RGB:0,0,0 caller:androidx.activity.EdgeToEdgeApi29.setUp:322 androidx.activity.EdgeToEdge.enable:95 tkm.vitamin.vpn.ui.ThemedActivity.onCreate:50 tkm.vitamin.vpn.ui.MainActivity.onCreate:142 android.app.Activity.performCreate:9433 android.app.Activity.performCreate:9376 android.app.Instrumentation.callActivityOnCreate:1537 android.app.ActivityThread.performLaunchActivity:4703 android.app.ActivityThread.handleLaunchActivity:4950 android.app.servertransaction.LaunchActivityItem.execute:222 
+12-05 16:17:39.040 32087 32087 I .vitamin.vpn:bg: Using generational CollectorTypeCMC GC.
+12-05 16:17:39.069 28462 32045 I ActivityThread: HardwareRenderer preload  done
+12-05 16:17:39.073 32087 32087 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-05 16:17:39.084 28462 28462 I NativeTurboSchedManager: Load libmiui_runtime
+12-05 16:17:39.085 28462 28462 E TurboSchedMonitor: failed to find setSchedAffinity method tkm.vitamin.vpn
+12-05 16:17:39.085 28462 28462 E TurboSchedMonitor: failed to find setSchedAffinity method tkm.vitamin.vpn
+12-05 16:17:39.105 28462 32097 W libc    : Access denied finding property "vendor.mivk.log.debug"
+12-05 16:17:39.106 28462 32097 D vulkan  : searching for layers in '/data/app/~~qFPnWH98-KBQOnx10vGevQ==/tkm.vitamin.vpn-lmF6iOimUBFzn5VluBxd0g==/lib/arm64'
+12-05 16:17:39.106 28462 32097 D vulkan  : searching for layers in '/data/app/~~qFPnWH98-KBQOnx10vGevQ==/tkm.vitamin.vpn-lmF6iOimUBFzn5VluBxd0g==/base.apk!/lib/arm64-v8a'
+12-05 16:17:39.130 28462 32097 D MMUD    : mtk_memory_debug_init tkm.vitamin.vpn 0xb400007403af1230
+12-05 16:17:39.139 28462 32097 E HWUI    : Archi_PipelineCache, LoadPipelineInfoFile /data/user_de/0/tkm.vitamin.vpn/cache/com.android.vulkan.pipelineinfo failed
+12-05 16:17:39.139 28462 32097 D HWUI    : [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-05 16:17:39.139 28462 32097 D HWUI    : [HWUI] EnhanceVkPipelineCache is enabled
+12-05 16:17:39.139 28462 32097 D HWUI    : [HWUI] Flag ddre enabled
+12-05 16:17:39.140 28462 32097 D SKIA    : [Skia] Flag vulkan_enhance_pipeline_cache enabled
+12-05 16:17:39.140 28462 32097 D SKIA    : [Skia] EnhanceVkPipelineCache is true
+12-05 16:17:39.150 32087 32087 I ActivityThread: Current dynamic renderEngine type=0
+12-05 16:17:39.160 32087 32130 D MiuiDownscaleImpl: set override inverted scale : 1.0
+12-05 16:17:39.177 32087 32087 I RENDER_TURBO: onActivityThreadCreate not in white list, pkg=tkm.vitamin.vpn:bg, type=rodin
+12-05 16:17:39.235 28462 28462 I WM-RemoteWorkManagerSer: Binding to RemoteWorkManager
+12-05 16:17:39.247 28462 32136 D MMUD    : get_leak_baseline 3246391296
+12-05 16:17:39.253 28462 28462 D DecorView: updateFreeformOutlineFromActivity, inFreeform=false,inFreeformWindowMode=false
+12-05 16:17:39.254 28462 28462 D WmSystemUiDebug: set navigation bar color,Alpha=0.0, RGB:0,0,0 caller:androidx.activity.EdgeToEdgeApi29.setUp:322 androidx.activity.EdgeToEdge.enable:95 tkm.vitamin.vpn.ui.ThemedActivity.onCreate:50 tkm.vitamin.vpn.activation.ActivationActivity.onCreate:65 android.app.Activity.performCreate:9433 android.app.Activity.performCreate:9376 android.app.Instrumentation.callActivityOnCreate:1537 android.app.ActivityThread.performLaunchActivity:4703 android.app.ActivityThread.handleLaunchActivity:4950 android.app.servertransaction.LaunchActivityItem.execute:222 
+12-05 16:17:39.260 28462 28462 D CompatChangeReporter: Compat change id reported: 63938206; UID 10689; state: ENABLED
+12-05 16:17:39.260 28462 32045 I ActivityThread: HardwareRenderer preload  done
+12-05 16:17:39.267 28462 28462 D CompatChangeReporter: Compat change id reported: 352594277; UID 10689; state: ENABLED
+12-05 16:17:39.274 32087 32087 D ActivityThread: setEmbeddedParam packageName=tkm.vitamin.vpn processName=tkm.vitamin.vpn:bg isEmbedded=false isIsolated=false
+12-05 16:17:39.279 28462 28462 D HWUI    : ImageDecoder_nDecodeBitmap: width = 38, height = 33, encodedFormat = 4
+12-05 16:17:39.279 28462 28462 W HWUI    : Image decoding logging dropped!
+12-05 16:17:39.279 28462 28462 D HWUI    : ImageDecoder_nDecodeBitmap: width = 38, height = 33, encodedFormat = 4
+12-05 16:17:39.279 28462 28462 W HWUI    : Image decoding logging dropped!
+12-05 16:17:39.280 28462 28462 D HWUI    : ImageDecoder_nDecodeBitmap: width = 38, height = 33, encodedFormat = 4
+12-05 16:17:39.280 28462 28462 W HWUI    : Image decoding logging dropped!
+12-05 16:17:39.282 28462 28462 D CompatChangeReporter: Compat change id reported: 303326708; UID 10689; state: ENABLED
+12-05 16:17:39.283 32087 32087 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-05 16:17:39.283 32087 32087 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-05 16:17:39.287 28462 28462 D HWUI    : ImageDecoder_nDecodeBitmap: width = 60, height = 72, encodedFormat = 4
+12-05 16:17:39.287 28462 28462 W HWUI    : Image decoding logging dropped!
+12-05 16:17:39.288 28462 28462 D HWUI    : ImageDecoder_nDecodeBitmap: width = 143, height = 72, encodedFormat = 4
+12-05 16:17:39.288 28462 28462 W HWUI    : Image decoding logging dropped!
+12-05 16:17:39.288 28462 28462 D HWUI    : ImageDecoder_nDecodeBitmap: width = 143, height = 72, encodedFormat = 4
+12-05 16:17:39.288 28462 28462 W HWUI    : Image decoding logging dropped!
+12-05 16:17:39.295 28462 28462 D ScrollerOptimizationManager: registerConfigChangedListener
+12-05 16:17:39.297 28462 28462 D SplineOverScroller: dynamic params is false
+12-05 16:17:39.302 28462 28462 D Activity: Activity = ActivityInfo{c59311 tkm.vitamin.vpn.activation.ActivationActivity}, Resume onConfigurationChanged = {1.0 999mcc11mnc [ru_RU] ldltr sw375dp w375dp h834dp 520dpi nrml long hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1220, 2712) mAppBounds=Rect(0, 0 - 1220, 2712) mMaxBounds=Rect(0, 0 - 1220, 2712) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0 mInSplitScreen=false letterBoxed=false foScaled=false isSpecificEmbedded=false embeddingScale=1.0} as.75 s.2 fontWeightAdjustment=0/d/0 themeChanged=0 themeChangedFlags=0 display=0 extraData = Bundle[{}] screenType=0/0}
+12-05 16:17:39.308 28462 28462 D nativeloader: Load libpowerhalwrap_jni.so using system ns (caller=/system_ext/framework/mediatek-framework.jar): ok
+12-05 16:17:39.308 28462 28462 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-05 16:17:39.308 28462 28462 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-05 16:17:39.308 28462 28462 I M-ProMotion: M-ProMotion is disabled
+12-05 16:17:39.311 28462 28462 I SurfaceFactory: [static] sSurfaceFactory = com.mediatek.view.impl.SurfaceFactoryImpl@b72696f
+12-05 16:17:39.313 28462 32196 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-05 16:17:39.313 28462 28462 D RenderLite: trim renderNode enable: false
+12-05 16:17:39.318 28462 28462 D CompatChangeReporter: Compat change id reported: 349153669; UID 10689; state: ENABLED
+12-05 16:17:39.319 28462 28462 D FramePredict: FramePredict init: false
+12-05 16:17:39.320 28462 28462 D FramePredict: init success
+12-05 16:17:39.320 28462 28462 W libc    : Access denied finding property "ro.vendor.perf.scroll_opt"
+12-05 16:17:39.321 28462 28462 E MI-PreRender: init cloud whiteList failed
+12-05 16:17:39.322 28462 32198 E FramePredict: registerContentObserver fail
+12-05 16:17:39.322 32087 32087 D nativeloader: Configuring clns-10 for other apk /data/app/~~qFPnWH98-KBQOnx10vGevQ==/tkm.vitamin.vpn-lmF6iOimUBFzn5VluBxd0g==/base.apk. target_sdk_version=35, uses_libraries=, library_path=<redacted>, permitted_path=<redacted>
+12-05 16:17:39.323 28462 28462 D tkm.vitamin.vpn: MiuiProcessManagerServiceStub setSchedFifo
+12-05 16:17:39.323 28462 28462 I MiuiProcessManagerImpl: setSchedFifo pid:28462, mode:3
+12-05 16:17:39.324 28462 32097 W libc    : Access denied finding property "ro.vendor.display.iris_x7.support"
+12-05 16:17:39.324 28462 32097 I pwIrisCR: isCnVersion = 0, isSupportIris = 0
+12-05 16:17:39.326 28462 32097 D HWUI    : TAG_DDRE, CanvasContext::setDdreActivities: 
+12-05 16:17:39.326 28462 28462 I ForceDarkHelperStubImpl: setViewRootImplForceDark: false for tkm.vitamin.vpn.activation.ActivationActivity@ce1ef13, reason: AppDarkModeEnable
+12-05 16:17:39.329 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.329 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.329 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.330 28462 28462 D InputEventReceiver: Input log is disabled in InputEventReceiver.
+12-05 16:17:39.331 28462 32097 D HWUI    : [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-05 16:17:39.331 28462 32097 D HWUI    : [HWUI] EnhanceVkPipelineCache is enabled
+12-05 16:17:39.331 28462 32097 D HWUI    : [HWUI] Flag ddre enabled
+12-05 16:17:39.332 28462 28462 D DecorViewImmersiveImpl: onAttachedToWindow. pkg: tkm.vitamin.vpn
+12-05 16:17:39.334 28462 28462 I ComputilityLevel: getComputilityLevel(): 4
+12-05 16:17:39.334 28462 28462 D DecorViewImmersiveImpl: tkm.vitamin.vpn.activation.ActivationActivity@ce1ef13 already set forced E2E by app
+12-05 16:17:39.334 28462 28462 D AutofillManager: view not autofillable - has multiline input type
+12-05 16:17:39.334 28462 28462 D AutofillManager: view not autofillable - has multiline input type
+12-05 16:17:39.335 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.335 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.335 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.335 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.353 32087 32087 D CompatChangeReporter: Compat change id reported: 202956589; UID 10689; state: ENABLED
+12-05 16:17:39.357 32087 32087 I .vitamin.vpn:bg: AssetManager2(0xb4000072e80bad58) locale list changing from [] to [ru-RU]
+12-05 16:17:39.358 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.358 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.359 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.364 28462 28462 E tkm.vitamin.vpn: [perfctl] 28462 28462 FPSGO ver:7
+12-05 16:17:39.364 28462 28462 E tkm.vitamin.vpn: [perfctl] 1 1 1 0
+12-05 16:17:39.364 28462 28462 D BufferQueueConsumer: [](id:6f2e00000000,api:0,p:-1,c:28462) connect: controlledByApp=false
+12-05 16:17:39.366 28462 28462 D BLASTBufferQueue: [VRI[ActivationActivity]#0](f:0,a:0) constructor()
+12-05 16:17:39.366 28462 28462 D BLASTBufferQueue: [VRI[ActivationActivity]#0](f:0,a:0) update width=1220 height=2712 format=-1 mTransformHint=0
+12-05 16:17:39.369 28462 28462 D VRI[ActivationActivity]: vri.Setup new sync=wmsSync-VRI[ActivationActivity]#0
+12-05 16:17:39.385 28462 32097 I GrallocExtra: gralloc_extra_query:is_SW3D 0
+12-05 16:17:39.417 32087 32087 E MiuiPreloadClassImpl: invoke error.
+12-05 16:17:39.420 32087 32157 D MiuiMonitorThread: Shared singleton Thread for stability monitor start
+12-05 16:17:39.425 32087 32087 D HWUI    : [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-05 16:17:39.425 32087 32087 D HWUI    : [HWUI] EnhanceVkPipelineCache is enabled
+12-05 16:17:39.425 32087 32087 D HWUI    : [HWUI] Flag ddre enabled
+12-05 16:17:39.442 32087 32087 V GraphicsEnvironment: Currently set values for:
+12-05 16:17:39.442 32087 32087 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[com.android.angle, com.linecorp.b612.android, com.campmobile.snow, com.google.android.apps.tachyon]
+12-05 16:17:39.442 32087 32087 V GraphicsEnvironment:   angle_gl_driver_selection_values=[angle, native, native, native]
+12-05 16:17:39.442 32087 32087 V GraphicsEnvironment: tkm.vitamin.vpn is not listed in per-application setting
+12-05 16:17:39.442 32087 32087 V GraphicsEnvironment: ANGLE allowlist from config: 
+12-05 16:17:39.442 32087 32087 V GraphicsEnvironment: tkm.vitamin.vpn is not listed in ANGLE allowlist or settings, returning default
+12-05 16:17:39.442 32087 32087 V GraphicsEnvironment: App is not on the allowlist for updatable production driver.
+12-05 16:17:39.443 32087 32087 D ActivityThread: useGrowthLimitOutExpendMethod invoke error.
+12-05 16:17:39.445 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 208
+12-05 16:17:39.446 32087 32157 I ActivityThread: TrafficStats init done
+12-05 16:17:39.449 32087 32157 I ForceDarkHelperStubImpl: initialize for tkm.vitamin.vpn , ForceDarkAppConfig: null
+12-05 16:17:39.451 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:39.452 32087 32157 D nativeloader: Load libforcedarkimpl.so using system ns (caller=/system_ext/framework/miui-framework.jar): ok
+12-05 16:17:39.453 32087 32157 D HWUI    : JNI_OnLoad success
+12-05 16:17:39.453 32087 32157 I MiuiForceDarkConfig: setConfig density:3.250000, mainRule:0, secondaryRule:0, tertiaryRule:0
+12-05 16:17:39.470 32087 32157 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-05 16:17:39.484 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 32.33 ms.
+12-05 16:17:39.484 32087 32157 I ActivityThread: Miui Feature Init done
+12-05 16:17:39.484 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 208
+12-05 16:17:39.485 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:39.491 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 6.34 ms.
+12-05 16:17:39.492 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 208
+12-05 16:17:39.492 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:39.502 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 9.41 ms.
+12-05 16:17:39.502 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 112
+12-05 16:17:39.502 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:39.517 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 14.88 ms.
+12-05 16:17:39.517 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 92
+12-05 16:17:39.518 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:39.532 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 14.71 ms.
+12-05 16:17:39.533 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 192
+12-05 16:17:39.533 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:39.534 32087 32087 D ResMonitorStub: The current process type is: third_party_app, process name is: tkm.vitamin.vpn:bg
+12-05 16:17:39.541 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 8.20 ms.
+12-05 16:17:39.544 28462 32097 I GrallocExtra: gralloc_extra_query:is_SW3D 0
+12-05 16:17:39.544 28462 32097 W libc    : Access denied finding property "ro.vendor.display.iris_x7.support"
+12-05 16:17:39.544 28462 32097 D BLASTBufferQueue: [VRI[ActivationActivity]#0](f:0,a:1) acquireNextBufferLocked size=1220x2712 mFrameNumber=1 applyTransaction=true mTimestamp=1067843464562647(auto) mPendingTransactions.size=0 graphicBufferId=122243359178752 transform=0
+12-05 16:17:39.545 28462 28462 D VRI[ActivationActivity]: vri.reportDrawFinished 0 0 Rect(0, 0 - 1220, 2712)
+12-05 16:17:39.548 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.548 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.548 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.539 28462 28462 W RenderThread: type=1400 audit(0.0:1197415): avc:  denied  { read } for  name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=573 scontext=u:r:untrusted_app:s0:c177,c258,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=tkm.vitamin.vpn
+12-05 16:17:39.568 28462 28462 I HandWritingStubImpl: refreshLastKeyboardType: <redacted>
+12-05 16:17:39.568 28462 28462 I HandWritingStubImpl: getCurrentKeyboardType: <redacted>
+12-05 16:17:39.570 28462 28462 D InsetsController: hide(ime(), fromIme=false)
+12-05 16:17:39.570 28462 28462 I ImeTracker: tkm.vitamin.vpn:d2e1d855: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-05 16:17:39.585 28462 28462 I HandWritingStubImpl: getCurrentKeyboardType: <redacted>
+12-05 16:17:39.608 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.608 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.608 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:39.611 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 92
+12-05 16:17:39.611 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:39.617 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 5.41 ms.
+12-05 16:17:39.617 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 208
+12-05 16:17:39.617 28462 32097 I SKIA    : CreateGraphicsPipeline pipeline cache hit. elpased time: 0.09 ms.
+12-05 16:17:39.617 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 208
+12-05 16:17:39.618 28462 32097 I SKIA    : CreateGraphicsPipeline pipeline cache hit. elpased time: 0.08 ms.
+12-05 16:17:39.652 28462 32223 D libEGL  : Post task 1
+12-05 16:17:39.655 28462 32289 D libEGL  : Worker thread start 482822726592
+12-05 16:17:39.655 28462 32289 D libEGL  : Run task 1
+12-05 16:17:39.739 32087 32087 D nativeloader: Load /data/app/~~qFPnWH98-KBQOnx10vGevQ==/tkm.vitamin.vpn-lmF6iOimUBFzn5VluBxd0g==/lib/arm64/librawline.so using class loader ns clns-10 (caller=/data/app/~~qFPnWH98-KBQOnx10vGevQ==/tkm.vitamin.vpn-lmF6iOimUBFzn5VluBxd0g==/base.apk!3): ok
+12-05 16:17:39.915 32087 32087 W .vitamin.vpn:bg: type=1400 audit(0.0:1197418): avc:  denied  { read } for  name="tcp" dev="proc" ino=4026532114 scontext=u:r:untrusted_app:s0:c177,c258,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=tkm.vitamin.vpn
+12-05 16:17:40.391 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067844310, downTime=1067844310, phoneEventTime=1796476660389 } moveCount:0
+12-05 16:17:40.394 28462 28462 D VRI[ActivationActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:17:40.490 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067844410, downTime=1067844310, phoneEventTime=1796476660489 } moveCount:0
+12-05 16:17:40.494 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 168
+12-05 16:17:40.495 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:40.546 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 51.23 ms.
+12-05 16:17:40.548 28462 28462 D ActivityThread: resolveViewAutofillFlags: autofillService = com.google.android.gms/.autofill.service.AutofillService
+12-05 16:17:40.551 28462 28462 D ActivityThread: resolveViewAutofillFlags: autofillService = com.google.android.gms/.autofill.service.AutofillService
+12-05 16:17:40.551 28462 28462 I AssistStructure: Flattened final assist data: 2296 bytes, containing 1 windows, 15 views
+12-05 16:17:40.700 28462 32498 D libEGL  : Post task 2
+12-05 16:17:40.700 28462 32289 D libEGL  : Run task 2
+12-05 16:17:41.315 28462 28462 W RenderThread: type=1400 audit(0.0:1197420): avc:  denied  { getattr } for  path="<redacted>" dev="sysfs" ino=135940 scontext=u:r:untrusted_app:s0:c177,c258,c512,c768 tcontext=u:object_r:sysfs_migt:s0 tclass=file permissive=0 app=tkm.vitamin.vpn
+12-05 16:17:41.320 28462 32097 E LB      : fail to open file: No such file or directory
+12-05 16:17:42.304 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067846219, downTime=1067846219, phoneEventTime=1796476662298 } moveCount:0
+12-05 16:17:42.305 28462 28462 D VRI[ActivationActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:17:42.305 28462 28462 D Editor  : Double tap detection is fail
+12-05 16:17:42.342 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067846260, downTime=1067846219, phoneEventTime=1796476662339 } moveCount:0
+12-05 16:17:42.344 28462 28462 D AutofillManager: view not autofillable - has multiline input type
+12-05 16:17:42.344 28462 28462 I HandWritingStubImpl: refreshLastKeyboardType: <redacted>
+12-05 16:17:42.345 28462 28462 I HandWritingStubImpl: getCurrentKeyboardType: <redacted>
+12-05 16:17:42.347 28462 28462 I AutofillManager: showAutofillDialog() return false due to improve fill dialog
+12-05 16:17:42.356 28462 28462 I ImeTracker: tkm.vitamin.vpn:86913caa: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser true
+12-05 16:17:42.360 28462 28462 D InsetsController: show(ime(), fromIme=false)
+12-05 16:17:42.364 28462 28462 D InsetsController: tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity  show: ime android.view.InsetsController@e96234 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.show:1321 android.view.inputmethod.InputMethodManager.showSoftInput:2587 android.view.inputmethod.InputMethodManager.showSoftInput:2471 android.view.inputmethod.InputMethodManager.showSoftInput:2463 
+12-05 16:17:42.365 28462 28462 D InsetsController: Setting requestedVisibleTypes to -1 (was -9)
+12-05 16:17:42.377 28462 28462 D MiuiMultiWindowUtils: freeform resolution args raw data:{  "wide_default":{    "freeform_args": {        "vertical_portrait":{"aspect_ratio":0.626, "original_ratio":0.5643,"original_scale":0.74,"top_margin":0.168,"left_margin":0.484},        "horizontal_portrait":{"aspect_ratio":0.626, "original_ratio":0.5643,"original_scale":0.74,"top_margin":0.1222,"left_margin":0.59745},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":0.6992,"original_scale":0.604,"top_margin":0.2596,"left_margin":0.2624},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":0.6992,"original_scale":0.604,"top_margin":0.213,"left_margin":0.3758}    },    "mini_freeform_args":{        "vertical_portrait":{"original_ratio":0.147},        "horizontal_portrait":{"original_ratio":0.147},        "vertical_landscape":{"original_ratio":0.165},        "horizontal_landscape":{"original_ratio":0.165}    }  },  "narrow_default": {    "freeform_args": {        "vertical_portrait":{"aspect_ratio":0.626, "original_ratio":1,"original_scale":0.74,"top_margin":0.0753,"left_margin":-1},        "horizontal_portrait":{"aspect_ratio":0.626, "original_ratio":1,"original_scale":0.5756,"top_margin":-1,"left_margin":0.0753},        "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.587,"top_margin":0.0753,"left_margin":-1},        "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.587,"top_margin":-1,"left_margin":0.0753}    },    "mini_freeform_args":{        "vertical_portrait":{"original_ratio":0.26},        "horizontal_portrait":{"original_ratio":0.26},        "vertical_landscape":{"original_ratio":0.293},        "horizontal_landscape":{"original_ratio":0.293}    }  },  "regular_default": {    "freeform_args": {      "vertical_portrait":{"aspect_ratio":0.625, "original_ratio":1,"original_scale":0.7,"top_margin":0.109,"left_margin":-1},      "horizontal_portrait":{"aspect_ratio":0.6667, "original_ratio":1,"original_scale":0.6102,"top_margin":-1,"left_margin":0.026},      "vertical_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.5899,"top_margin":0.109,"left_margin":-1},      "horizontal_landscape":{"aspect_ratio":1.6, "original_ratio":1,"original_scale":0.5899,"top_margin":-1,"left_margin":0.026}    },    "mini_freeform_args":{      "vertical_portrait":{"original_ratio":0.25},      "horizontal_portrait":{"original_ratio":0.25},      "vertical_landscape":{"original_ratio":0.25},      "horizontal_landscape":{"original_ratio":0.25}    }  },  "pad_default": {    "freeform_args": {      "vertical_portrait":{"aspect_ratio":0.5625, "original_ratio":0.375,"original_scale":0.835,"top_margin":0.049,"left_margin":0.2775},      "horizontal_portrait":{"aspect_ratio":0.5625, "original_ratio":0.375,"original_scale":0.835,"top_margin":-1,"left_margin":0.6525},      "vertical_landscape":{"aspect_ratio":-1, "original_ratio":1,"original_scale":0.468,"top_margin":0.049,"left_margin":-1},      "horizontal_landscape":{"aspect_ratio":-1, "original_ratio":1,"original_scale":0.468,"top_margin":-1,"left_margin":0.4976}    },    "mini_freeform_args":{      "vertical_portrait":{"original_ratio":0.144},      "horizontal_portrait":{"original_ratio":0.144},      "vertical_landscape":{"original_ratio":0.2},      "horizontal_landscape":{"original_ratio":0.2}    }  }}
+12-05 16:17:42.378 28462 28462 D MiuiMultiWindowUtils: initFreeFormResolutionArgs failed, device is rodin
+12-05 16:17:42.386 28462 32097 D HWUI    : TAG_DDRE, CanvasContext::setDdreActivities: 
+12-05 16:17:42.386 28462 28462 I ForceDarkHelperStubImpl: setViewRootImplForceDark: false for tkm.vitamin.vpn.activation.ActivationActivity@ce1ef13, reason: AppDarkModeEnable
+12-05 16:17:42.389 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.389 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.389 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.389 28462 28462 D InputEventReceiver: Input log is disabled in InputEventReceiver.
+12-05 16:17:42.389 28462 28462 D EditorStubImpl: Type = 0, RectF = RectF(862.0, 840.0, 992.0, 970.0), mInsertionHandleData = [HandleData{mIsShow=false, mPosition=RectF(0.0, 0.0, 0.0, 0.0)}]
+12-05 16:17:42.389 28462 28462 W EditorStubImpl: Two list size not equals,try recover it
+12-05 16:17:42.389 28462 28462 D EditorStubImpl: isMultiHandle = false, status = 1, sendData = [RectF(862.0, 840.0, 992.0, 970.0)]
+12-05 16:17:42.390 28462 28462 V TextViewImpl: sendCursorInfo support:true
+12-05 16:17:42.391 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 92
+12-05 16:17:42.392 28462 32097 I SKIA    : CreateGraphicsPipeline pipeline cache hit. elpased time: 0.13 ms.
+12-05 16:17:42.393 28462 32097 D HWUI    : [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-05 16:17:42.393 28462 32097 D HWUI    : [HWUI] EnhanceVkPipelineCache is enabled
+12-05 16:17:42.393 28462 32097 D HWUI    : [HWUI] Flag ddre enabled
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.393 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.397 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.397 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.397 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.397 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.397 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.397 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.397 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.397 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.397 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.397 28462 28462 D BufferQueueConsumer: [](id:6f2e00000001,api:0,p:-1,c:28462) connect: controlledByApp=false
+12-05 16:17:42.397 28462 28462 D BLASTBufferQueue: [VRI[PopupWindow:3e9]#1](f:0,a:0) constructor()
+12-05 16:17:42.397 28462 28462 D BLASTBufferQueue: [VRI[PopupWindow:3e9]#1](f:0,a:0) update width=130 height=130 format=-3 mTransformHint=0
+12-05 16:17:42.398 28462 28462 I ForceDarkHelperStubImpl: setViewRootImplForceDark: false for tkm.vitamin.vpn.activation.ActivationActivity@ce1ef13, reason: AppDarkModeEnable
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =153 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =153 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =153 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =153 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =153 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =153 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.398 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =153 hasIntersection =false
+12-05 16:17:42.399 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.399 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.399 28462 28462 D VRI[PopupWindow:3e9]: vri.Setup new sync=wmsSync-VRI[PopupWindow:3e9]#2
+12-05 16:17:42.401 28462 32097 D BLASTBufferQueue: [VRI[PopupWindow:3e9]#1](f:0,a:1) acquireNextBufferLocked size=130x130 mFrameNumber=1 applyTransaction=true mTimestamp=1067846322213109(auto) mPendingTransactions.size=0 graphicBufferId=122243359178757 transform=0
+12-05 16:17:42.401 28462 28462 D VRI[PopupWindow:3e9]: vri.reportDrawFinished 0 0 Rect(862, 840 - 992, 970)
+12-05 16:17:42.402 28462 28462 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda16@2d46da0
+12-05 16:17:42.404 28462 28462 W tkm.vitamin.vpn: Binder 0xb4000072b80e0220 destroyed after setInheritRt before being parceled.
+12-05 16:17:42.412 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.412 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.412 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.412 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.412 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =153 hasIntersection =false
+12-05 16:17:42.412 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =153 hasIntersection =false
+12-05 16:17:42.412 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.412 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =153 hasIntersection =false
+12-05 16:17:42.412 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.412 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.412 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.412 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =130 hasIntersection =false
+12-05 16:17:42.413 28462 28462 D EditorStubImpl: Type = 2, RectF = RectF(862.0, 840.0, 992.0, 970.0), mInsertionHandleData = [HandleData{mIsShow=true, mPosition=RectF(862.0, 840.0, 992.0, 970.0)}]
+12-05 16:17:42.413 28462 28462 D EditorStubImpl: isMultiHandle = false, status = 3, sendData = [RectF(862.0, 840.0, 992.0, 970.0)]
+12-05 16:17:42.420 28462 32109 D BLASTBufferQueue: [VRI[PopupWindow:3e9]#1](f:0,a:1) destructor()
+12-05 16:17:42.421 28462 32109 D BufferQueueConsumer: [VRI[PopupWindow:3e9]#1(BLAST Consumer)1](id:6f2e00000001,api:0,p:-1,c:28462) disconnect: caller 0
+12-05 16:17:42.466 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.466 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.466 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.508 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.508 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.508 28462 28462 D InsetsController: tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity  show: ime android.view.InsetsController@e96234 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.onControlsChanged:1147 android.view.ViewRootImpl.onActiveControlsChanged:3360 android.view.ViewRootImpl.handleInsetsControlChanged:3314 android.view.ViewRootImpl$W.insetsControlChanged:13894 
+12-05 16:17:42.509 28462 32724 D InsetsController: default animation onReady types: 8 controller=android.view.InsetsAnimationControlImpl@c4f92cd
+12-05 16:17:42.509 28462 32724 D ViewRootImplStubImpl: requestedTypes: 8
+12-05 16:17:42.509 28462 32724 D ViewRootImplStubImpl: supportImeDynamicVIP: false
+12-05 16:17:42.512 28462 32724 D ViewRootImplStubImpl: onAnimationStart
+12-05 16:17:42.512 28462 32724 D ViewRootImplStubImpl: notifyImeAnimEvent: isForShow = true, isAnimStart = true, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-05 16:17:42.512 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.512 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.512 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.512 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:42.513 28462 32724 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=tkm.vitamin.vpn
+12-05 16:17:42.514 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.0
+12-05 16:17:42.515 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 92
+12-05 16:17:42.515 28462 32097 I SKIA    : CreateGraphicsPipeline pipeline cache hit. elpased time: 0.10 ms.
+12-05 16:17:42.521 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.011805006
+12-05 16:17:42.529 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.043634165
+12-05 16:17:42.537 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.08912612
+12-05 16:17:42.538 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 92
+12-05 16:17:42.538 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:42.542 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 4.19 ms.
+12-05 16:17:42.545 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.14337966
+12-05 16:17:42.554 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.20265926
+12-05 16:17:42.562 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.26415884
+12-05 16:17:42.570 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.32580358
+12-05 16:17:42.579 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.38609627
+12-05 16:17:42.587 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.44399372
+12-05 16:17:42.595 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.49880034
+12-05 16:17:42.604 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.5500866
+12-05 16:17:42.612 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.5976246
+12-05 16:17:42.621 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.6413516
+12-05 16:17:42.629 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.6812971
+12-05 16:17:42.637 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.71758485
+12-05 16:17:42.645 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.7503757
+12-05 16:17:42.654 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.7798757
+12-05 16:17:42.662 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.8063092
+12-05 16:17:42.670 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.82991415
+12-05 16:17:42.679 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.85091877
+12-05 16:17:42.687 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.8695579
+12-05 16:17:42.695 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.8860554
+12-05 16:17:42.704 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9006209
+12-05 16:17:42.712 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9134536
+12-05 16:17:42.721 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9247341
+12-05 16:17:42.729 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9346331
+12-05 16:17:42.737 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9433013
+12-05 16:17:42.739 28462 32729 D libEGL  : Post task 3
+12-05 16:17:42.739 28462 32289 D libEGL  : Run task 3
+12-05 16:17:42.745 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.95087963
+12-05 16:17:42.753 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.95749485
+12-05 16:17:42.762 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.96326
+12-05 16:17:42.771 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.96827716
+12-05 16:17:42.778 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.97263753
+12-05 16:17:42.787 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9764222
+12-05 16:17:42.795 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9797037
+12-05 16:17:42.804 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9825449
+12-05 16:17:42.812 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.985002
+12-05 16:17:42.821 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9871248
+12-05 16:17:42.829 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9889569
+12-05 16:17:42.839 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9905367
+12-05 16:17:42.845 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99189734
+12-05 16:17:42.853 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99306816
+12-05 16:17:42.862 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99407464
+12-05 16:17:42.870 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.994939
+12-05 16:17:42.879 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99568075
+12-05 16:17:42.887 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99631673
+12-05 16:17:42.896 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9968614
+12-05 16:17:42.904 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9973276
+12-05 16:17:42.912 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9977263
+12-05 16:17:42.920 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9980671
+12-05 16:17:42.929 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.998358
+12-05 16:17:42.937 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9986062
+12-05 16:17:42.945 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9988178
+12-05 16:17:42.954 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 1.0
+12-05 16:17:42.956 28462 32724 D ViewRootImplStubImpl: onAnimationEnd,canceled: false
+12-05 16:17:42.957 28462 32724 D ViewRootImplStubImpl: supportImeDynamicVIP: false
+12-05 16:17:42.959 28462 32724 D InsetsAnimationCtrlImpl: notifyFinished shown: true, currentAlpha: 1,000000, currentInsets: Insets{left=0, top=0, right=0, bottom=1270}
+12-05 16:17:42.959 28462 32724 D InsetsAnimationCtrlImpl: Animation finished abruptly.
+12-05 16:17:42.959 28462 32724 D InsetsController: onAnimationFinish showOnFinish: true
+12-05 16:17:42.959 28462 28462 D InsetsController: cancelAnimation of types:8 animType:0 host:<redacted> invokeCallback=false
+12-05 16:17:42.960 28462 32724 D ViewRootImplStubImpl: notifyImeAnimEvent: isForShow = true, isAnimStart = false, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-05 16:17:42.960 28462 28462 D InsetsController: notifyFinished. shown: true runner=android.view.InsetsAnimationThreadControlRunner@92e7ed0
+12-05 16:17:42.961 28462 28462 I ImeTracker: tkm.vitamin.vpn:86913caa: onShown
+12-05 16:17:43.095 28462 28462 D EditorStubImpl: Type = 2, RectF = RectF(862.0, 840.0, 992.0, 970.0), mInsertionHandleData = [HandleData{mIsShow=false, mPosition=RectF(862.0, 840.0, 992.0, 970.0)}]
+12-05 16:17:43.106 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 136
+12-05 16:17:43.107 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:43.111 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 4.00 ms.
+12-05 16:17:43.307 28462 32734 D libEGL  : Post task 4
+12-05 16:17:43.308 28462 32289 D libEGL  : Run task 4
+12-05 16:17:43.655 28462 28462 D EditorStubImpl: Type = 2, RectF = RectF(862.0, 840.0, 992.0, 970.0), mInsertionHandleData = [HandleData{mIsShow=false, mPosition=RectF(862.0, 840.0, 992.0, 970.0)}]
+12-05 16:17:43.999 28462 28462 I MIUIInput: [KeyEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity', KeyEvent { action=ACTION_DOWN, keyCode=<redacted>, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=1067847863000000, downTime=1067847863000000, deviceId=-1, source=0x101, displayId=0 }, phoneEventTime=1796476663942
+12-05 16:17:44.000 28462 28462 I MIUIInput: back key event finish by ImeInputStage, handled: true
+12-05 16:17:44.001 28462 28462 I MIUIInput: [KeyEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity', KeyEvent { action=ACTION_UP, keyCode=<redacted>, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=1067847917000000, downTime=1067847863000000, deviceId=-1, source=0x101, displayId=0 }, phoneEventTime=1796476663996
+12-05 16:17:44.004 28462 28462 D InsetsController: hide(ime(), fromIme=false)
+12-05 16:17:44.004 28462 28462 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@249e1f6
+12-05 16:17:44.004 28462 28462 D InsetsController: tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity hide: ime android.view.InsetsController@e96234 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.hide:1439 android.view.inputmethod.InputMethodManager$H.handleMessage:1501 android.os.Handler.dispatchMessage:114 android.os.Looper.loopOnce:274 
+12-05 16:17:44.004 28462 28462 D InsetsController: Setting requestedVisibleTypes to -9 (was -1)
+12-05 16:17:44.005 28462 32724 D InsetsController: default animation onReady types: 8 controller=android.view.InsetsAnimationControlImpl@59490ef
+12-05 16:17:44.005 28462 32724 D ViewRootImplStubImpl: requestedTypes: 8
+12-05 16:17:44.005 28462 28462 D InsetsController: hide(ime(), fromIme=false)
+12-05 16:17:44.005 28462 28462 I ImeTracker: ru.yandex.androidkeyboard:<redacted> onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-05 16:17:44.005 28462 28462 I MIUIInput: back key event finish by ImeInputStage, handled: true
+12-05 16:17:44.005 28462 32724 D ViewRootImplStubImpl: supportImeDynamicVIP: false
+12-05 16:17:44.009 28462 32724 D ViewRootImplStubImpl: onAnimationStart
+12-05 16:17:44.009 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:44.009 28462 32724 D ViewRootImplStubImpl: notifyImeAnimEvent: isForShow = false, isAnimStart = true, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-05 16:17:44.009 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:44.009 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:44.009 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:44.012 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.0
+12-05 16:17:44.018 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.013324397
+12-05 16:17:44.023 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:44.023 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:44.023 28462 28462 I ImeTracker: system_server:<redacted> onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-05 16:17:44.026 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.048945576
+12-05 16:17:44.034 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.099221796
+12-05 16:17:44.042 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.15841442
+12-05 16:17:44.051 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.22227201
+12-05 16:17:44.059 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.28768986
+12-05 16:17:44.067 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.35245708
+12-05 16:17:44.076 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.415049
+12-05 16:17:44.084 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.47444564
+12-05 16:17:44.092 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.5300213
+12-05 16:17:44.100 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.5814442
+12-05 16:17:44.109 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.6285863
+12-05 16:17:44.117 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.67147744
+12-05 16:17:44.126 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.7102565
+12-05 16:17:44.134 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.7451212
+12-05 16:17:44.143 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.7763121
+12-05 16:17:44.150 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.8041023
+12-05 16:17:44.158 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.82877004
+12-05 16:17:44.167 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.8505997
+12-05 16:17:44.175 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.8698583
+12-05 16:17:44.184 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.88680464
+12-05 16:17:44.192 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.90168196
+12-05 16:17:44.201 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9147143
+12-05 16:17:44.209 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.92610997
+12-05 16:17:44.217 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9360545
+12-05 16:17:44.226 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9447192
+12-05 16:17:44.234 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.95225763
+12-05 16:17:44.242 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.95880604
+12-05 16:17:44.251 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9644875
+12-05 16:17:44.258 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9694104
+12-05 16:17:44.268 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9736711
+12-05 16:17:44.275 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9773546
+12-05 16:17:44.284 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.98053616
+12-05 16:17:44.292 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.98328155
+12-05 16:17:44.300 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9856486
+12-05 16:17:44.309 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9876881
+12-05 16:17:44.317 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.98944366
+12-05 16:17:44.325 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9909537
+12-05 16:17:44.333 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9922516
+12-05 16:17:44.342 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99336636
+12-05 16:17:44.350 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9943234
+12-05 16:17:44.358 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99514437
+12-05 16:17:44.367 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99584836
+12-05 16:17:44.376 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9964518
+12-05 16:17:44.384 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99696875
+12-05 16:17:44.392 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9974114
+12-05 16:17:44.400 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9977901
+12-05 16:17:44.408 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9981141
+12-05 16:17:44.416 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9983911
+12-05 16:17:44.425 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99862784
+12-05 16:17:44.434 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9988301
+12-05 16:17:44.442 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 1.0
+12-05 16:17:44.443 28462 32724 D ViewRootImplStubImpl: onAnimationEnd,canceled: false
+12-05 16:17:44.444 28462 32724 D ViewRootImplStubImpl: supportImeDynamicVIP: false
+12-05 16:17:44.445 28462 32724 D InsetsAnimationCtrlImpl: notifyFinished shown: false, currentAlpha: 0,000000, currentInsets: Insets{left=0, top=0, right=0, bottom=0}
+12-05 16:17:44.445 28462 32724 D InsetsAnimationCtrlImpl: Animation finished abruptly.
+12-05 16:17:44.445 28462 32724 D InsetsController: onAnimationFinish showOnFinish: false
+12-05 16:17:44.445 28462 28462 D InsetsController: cancelAnimation of types:8 animType:1 host:<redacted> invokeCallback=false
+12-05 16:17:44.445 28462 32724 D ViewRootImplStubImpl: notifyImeAnimEvent: isForShow = false, isAnimStart = false, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-05 16:17:44.446 28462 28462 D InsetsController: notifyFinished. shown: false runner=android.view.InsetsAnimationThreadControlRunner@c34d0b
+12-05 16:17:44.662 28462 32097 E tkm.vitamin.vpn: FrameInsert open fail: No such file or directory
+12-05 16:17:44.829 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067848746, downTime=1067848746, phoneEventTime=1796476664825 } moveCount:0
+12-05 16:17:44.829 28462 28462 D VRI[ActivationActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:17:44.898 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067848816, downTime=1067848746, phoneEventTime=1796476664895 } moveCount:1
+12-05 16:17:45.004 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:45.004 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:45.004 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:45.709 28462 28462 I PowerHalMgrImpl: perfLockAcq is supported. 
+12-05 16:17:45.709 28462 28462 D AutofillManager: view not autofillable - has multiline input type
+12-05 16:17:45.719 28462 28462 D EditorStubImpl: Type = 2, RectF = RectF(862.0, 840.0, 992.0, 970.0), mInsertionHandleData = [HandleData{mIsShow=false, mPosition=RectF(862.0, 840.0, 992.0, 970.0)}]
+12-05 16:17:45.774 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:45.774 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:45.774 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:46.033 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:46.034 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:46.034 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:46.876 28462 28462 D VRI[ActivationActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-05 16:17:46.887 28462 28462 D AutofillManager: view not autofillable - has multiline input type
+12-05 16:17:46.893 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:46.893 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:46.893 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:46.893 28462 28462 W tkm.vitamin.vpn: Binder 0xb4000072b80d6200 destroyed after setInheritRt before being parceled.
+12-05 16:17:46.894 28462 28462 D BLASTBufferQueue: [VRI[ActivationActivity]#0](f:0,a:2) destructor()
+12-05 16:17:46.894 28462 28462 D BufferQueueConsumer: [VRI[ActivationActivity]#0(BLAST Consumer)0](id:6f2e00000000,api:0,p:-1,c:28462) disconnect: caller 28462
+12-05 16:17:46.896 28462 28462 I AutofillManager: onInvisibleForAutofill(): expiringResponse
+12-05 16:17:46.897 28462 28462 D EditorStubImpl: Type = 2, RectF = RectF(862.0, 840.0, 992.0, 970.0), mInsertionHandleData = [HandleData{mIsShow=false, mPosition=RectF(862.0, 840.0, 992.0, 970.0)}]
+12-05 16:17:55.146 28462 32039 D ActivityThread: invoke error.
+12-05 16:17:55.161 28462 28462 I ForceDarkHelperStubImpl: setViewRootImplForceDark: false for tkm.vitamin.vpn.activation.ActivationActivity@ce1ef13, reason: AppDarkModeEnable
+12-05 16:17:55.163 28462 32039 D ActivityThread: invoke error.
+12-05 16:17:55.184 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.184 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.184 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.189 28462 28462 D Activity: Activity = ActivityInfo{c59311 tkm.vitamin.vpn.activation.ActivationActivity}, Resume onConfigurationChanged = {1.0 999mcc11mnc [ru_RU] ldltr sw375dp w375dp h834dp 520dpi nrml long hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1220, 2712) mAppBounds=Rect(0, 0 - 1220, 2712) mMaxBounds=Rect(0, 0 - 1220, 2712) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0 mInSplitScreen=false letterBoxed=false foScaled=false isSpecificEmbedded=false embeddingScale=1.0} as.75 s.2 fontWeightAdjustment=0/d/0 themeChanged=0 themeChangedFlags=0 display=0 extraData = Bundle[{}] screenType=0/0}
+12-05 16:17:55.196 28462 28462 D AutofillManager: view not autofillable - has multiline input type
+12-05 16:17:55.197 28462 28462 D AutofillManager: view not autofillable - has multiline input type
+12-05 16:17:55.202 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.202 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.202 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.202 28462 28462 D BufferQueueConsumer: [](id:6f2e00000002,api:0,p:-1,c:28462) connect: controlledByApp=false
+12-05 16:17:55.203 28462 28462 D BLASTBufferQueue: [VRI[ActivationActivity]#2](f:0,a:0) constructor()
+12-05 16:17:55.203 28462 28462 D BLASTBufferQueue: [VRI[ActivationActivity]#2](f:0,a:0) update width=1220 height=2712 format=-1 mTransformHint=0
+12-05 16:17:55.204 28462 28462 D VRI[ActivationActivity]: vri.Setup new sync=wmsSync-VRI[ActivationActivity]#4
+12-05 16:17:55.211 28462 32097 D BLASTBufferQueue: [VRI[ActivationActivity]#2](f:0,a:1) acquireNextBufferLocked size=1220x2712 mFrameNumber=1 applyTransaction=true mTimestamp=1067859132334109(auto) mPendingTransactions.size=0 graphicBufferId=122243359178762 transform=0
+12-05 16:17:55.212 28462 28462 D VRI[ActivationActivity]: vri.reportDrawFinished 0 0 Rect(0, 0 - 1220, 2712)
+12-05 16:17:55.230 28462 32035 W tkm.vitamin.vpn: Cleared Reference was only reachable from finalizer (only reported once)
+12-05 16:17:55.245 28462 28462 I HandWritingStubImpl: refreshLastKeyboardType: <redacted>
+12-05 16:17:55.245 28462 28462 I HandWritingStubImpl: getCurrentKeyboardType: <redacted>
+12-05 16:17:55.254 28462 28462 D InsetsController: show(ime(), fromIme=false)
+12-05 16:17:55.254 28462 28462 D InsetsController: tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity  show: ime android.view.InsetsController@e96234 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.show:1321 android.view.inputmethod.InputMethodManager$H.handleMessage:1498 android.os.Handler.dispatchMessage:114 android.os.Looper.loopOnce:274 
+12-05 16:17:55.254 28462 28462 D InsetsController: Setting requestedVisibleTypes to -1 (was -9)
+12-05 16:17:55.260 28462 28462 D EditorStubImpl: Type = 2, RectF = RectF(862.0, 840.0, 992.0, 970.0), mInsertionHandleData = [HandleData{mIsShow=false, mPosition=RectF(862.0, 840.0, 992.0, 970.0)}]
+12-05 16:17:55.283 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.283 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.283 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.283 28462 28462 W FinalizerDaemon: type=1400 audit(0.0:1197446): avc:  denied  { getopt } for  path="<redacted>" scontext=u:r:untrusted_app:s0:c177,c258,c512,c768 tcontext=u:r:zygote:s0 tclass=unix_stream_socket permissive=0 app=tkm.vitamin.vpn
+12-05 16:17:55.347 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.347 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.347 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.380 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.380 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.380 28462 28462 D InsetsController: tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity  show: ime android.view.InsetsController@e96234 android.view.InsetsController.applyAnimation:2241 android.view.InsetsController.applyAnimation:2212 android.view.InsetsController.onControlsChanged:1147 android.view.ViewRootImpl.onActiveControlsChanged:3360 android.view.ViewRootImpl.handleInsetsControlChanged:3314 android.view.ViewRootImpl$W.insetsControlChanged:13894 
+12-05 16:17:55.380 28462 32724 D InsetsController: default animation onReady types: 8 controller=android.view.InsetsAnimationControlImpl@9942ceb
+12-05 16:17:55.381 28462 32724 D ViewRootImplStubImpl: requestedTypes: 8
+12-05 16:17:55.381 28462 32724 D ViewRootImplStubImpl: supportImeDynamicVIP: false
+12-05 16:17:55.384 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.384 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.384 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.384 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:55.386 28462 32724 D ViewRootImplStubImpl: onAnimationStart
+12-05 16:17:55.386 28462 32724 D ViewRootImplStubImpl: notifyImeAnimEvent: isForShow = true, isAnimStart = true, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-05 16:17:55.386 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.0
+12-05 16:17:55.392 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.011803382
+12-05 16:17:55.400 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.043636795
+12-05 16:17:55.409 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.0891372
+12-05 16:17:55.418 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.14339907
+12-05 16:17:55.425 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.20268185
+12-05 16:17:55.435 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.26417777
+12-05 16:17:55.447 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.3258137
+12-05 16:17:55.451 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.38610074
+12-05 16:17:55.460 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.443988
+12-05 16:17:55.468 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.4987943
+12-05 16:17:55.477 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.550079
+12-05 16:17:55.484 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.5976198
+12-05 16:17:55.494 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.64134055
+12-05 16:17:55.509 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.6812798
+12-05 16:17:55.517 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.7175554
+12-05 16:17:55.526 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.7503407
+12-05 16:17:55.533 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.7798372
+12-05 16:17:55.544 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.80627126
+12-05 16:17:55.551 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.8298761
+12-05 16:17:55.559 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.850883
+12-05 16:17:55.568 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.8695262
+12-05 16:17:55.577 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.886029
+12-05 16:17:55.583 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9005984
+12-05 16:17:55.591 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9134329
+12-05 16:17:55.600 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9247162
+12-05 16:17:55.610 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.93461406
+12-05 16:17:55.617 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9432834
+12-05 16:17:55.627 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9508628
+12-05 16:17:55.633 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9574788
+12-05 16:17:55.639 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067859558, downTime=1067859558, phoneEventTime=1796476675637 } moveCount:0
+12-05 16:17:55.639 28462 28462 D VRI[ActivationActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:17:55.641 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9632451
+12-05 16:17:55.650 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9682638
+12-05 16:17:55.660 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9726256
+12-05 16:17:55.667 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.97641164
+12-05 16:17:55.676 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.97969395
+12-05 16:17:55.684 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.982536
+12-05 16:17:55.692 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9849947
+12-05 16:17:55.700 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9871189
+12-05 16:17:55.705 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067859624, downTime=1067859558, phoneEventTime=1796476675703 } moveCount:1
+12-05 16:17:55.709 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.98895246
+12-05 16:17:55.716 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99053323
+12-05 16:17:55.719 28462 28462 D EditorStubImpl: Type = 2, RectF = RectF(862.0, 840.0, 992.0, 970.0), mInsertionHandleData = [HandleData{mIsShow=false, mPosition=RectF(862.0, 840.0, 992.0, 970.0)}]
+12-05 16:17:55.726 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99189466
+12-05 16:17:55.734 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9930659
+12-05 16:17:55.741 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99407285
+12-05 16:17:55.749 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99493766
+12-05 16:17:55.758 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99567974
+12-05 16:17:55.766 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.996316
+12-05 16:17:55.775 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.996861
+12-05 16:17:55.783 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9973274
+12-05 16:17:55.783 28462 28462 D EditorStubImpl: Type = 2, RectF = RectF(862.0, 840.0, 992.0, 970.0), mInsertionHandleData = [HandleData{mIsShow=false, mPosition=RectF(862.0, 840.0, 992.0, 970.0)}]
+12-05 16:17:55.791 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9977262
+12-05 16:17:55.800 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.99806696
+12-05 16:17:55.815 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9983579
+12-05 16:17:55.825 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9986061
+12-05 16:17:55.833 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 0.9988177
+12-05 16:17:55.841 28462 32724 D ViewRootImplStubImpl: onAnimationUpdate, value: 1.0
+12-05 16:17:55.842 28462 32724 D ViewRootImplStubImpl: onAnimationEnd,canceled: false
+12-05 16:17:55.843 28462 32724 D ViewRootImplStubImpl: supportImeDynamicVIP: false
+12-05 16:17:55.844 28462 32724 D InsetsAnimationCtrlImpl: notifyFinished shown: true, currentAlpha: 1,000000, currentInsets: Insets{left=0, top=0, right=0, bottom=1270}
+12-05 16:17:55.845 28462 32724 D InsetsAnimationCtrlImpl: Animation finished abruptly.
+12-05 16:17:55.845 28462 32724 D InsetsController: onAnimationFinish showOnFinish: true
+12-05 16:17:55.845 28462 32724 D ViewRootImplStubImpl: notifyImeAnimEvent: isForShow = true, isAnimStart = false, has context = true, has AutofillManager = true, isMiuiAnim = true
+12-05 16:17:55.845 28462 28462 D InsetsController: cancelAnimation of types:8 animType:0 host:<redacted> invokeCallback=false
+12-05 16:17:55.845 28462 28462 D InsetsController: notifyFinished. shown: true runner=android.view.InsetsAnimationThreadControlRunner@b6662f4
+12-05 16:17:55.845 28462 28462 I ImeTracker: system_server:<redacted> onShown
+12-05 16:17:56.258 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067860176, downTime=1067860176, phoneEventTime=1796476676255 } moveCount:0
+12-05 16:17:56.259 28462 28462 D VRI[ActivationActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:17:56.301 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.activation.ActivationActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067860219, downTime=1067860176, phoneEventTime=1796476676298 } moveCount:0
+12-05 16:17:56.324 28462 28462 D CompatChangeReporter: Compat change id reported: 270674727; UID 10689; state: ENABLED
+12-05 16:17:56.350 28462 28462 D AutofillManager: view not autofillable - has multiline input type
+12-05 16:17:56.366 28462 32045 I ActivityThread: HardwareRenderer preload  done
+12-05 16:17:56.368 28462 28462 I tkm.vitamin.vpn: AssetManager2(0xb4000072e80cc378) locale list changing from [] to [ru-RU]
+12-05 16:17:56.373 28462 28462 D DecorView: updateFreeformOutlineFromActivity, inFreeform=false,inFreeformWindowMode=false
+12-05 16:17:56.374 28462 28462 D WmSystemUiDebug: set navigation bar color,Alpha=0.0, RGB:0,0,0 caller:androidx.activity.EdgeToEdgeApi29.setUp:322 androidx.activity.EdgeToEdge.enable:95 tkm.vitamin.vpn.ui.ThemedActivity.onCreate:50 tkm.vitamin.vpn.ui.MainActivity.onCreate:142 android.app.Activity.performCreate:9433 android.app.Activity.performCreate:9376 android.app.Instrumentation.callActivityOnCreate:1537 android.app.ActivityThread.performLaunchActivity:4703 android.app.ActivityThread.handleLaunchActivity:4950 android.app.servertransaction.LaunchActivityItem.execute:222 
+12-05 16:17:56.382 28462 28462 D ScrollerOptimizationManager: registerConfigChangedListener
+12-05 16:17:56.383 28462 28462 D ScrollerOptimizationManager: registerConfigChangedListener
+12-05 16:17:56.407 28462 28462 D ScrollerOptimizationManager: registerConfigChangedListener
+12-05 16:17:56.412 28462 28462 D ScrollerOptimizationManager: registerConfigChangedListener
+12-05 16:17:56.434 28462 28462 E NativeTurboSchedManagerJni: ioctl 8 failed!
+12-05 16:17:56.434 28462 28462 E TurboSchedMonitor: failed to find setSchedAffinity method tkm.vitamin.vpn
+12-05 16:17:56.436 28462 28462 E TurboSchedMonitor: failed to find setSchedAffinity method tkm.vitamin.vpn
+12-05 16:17:56.436 28462 28462 E NativeTurboSchedManagerJni: ioctl 9 failed!
+12-05 16:17:56.450 28462 28462 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-05 16:17:56.450 28462 28462 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-05 16:17:56.457 28462 28462 D Activity: Activity = ActivityInfo{11ca2df tkm.vitamin.vpn.ui.MainActivity}, Resume onConfigurationChanged = {1.0 999mcc11mnc [ru_RU] ldltr sw375dp w375dp h834dp 520dpi nrml long hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1220, 2712) mAppBounds=Rect(0, 0 - 1220, 2712) mMaxBounds=Rect(0, 0 - 1220, 2712) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0 mInSplitScreen=false letterBoxed=false foScaled=false isSpecificEmbedded=false embeddingScale=1.0} as.75 s.2 fontWeightAdjustment=0/d/0 themeChanged=0 themeChangedFlags=0 display=0 extraData = Bundle[{}] screenType=0/0}
+12-05 16:17:56.462 28462 32097 D HWUI    : TAG_DDRE, CanvasContext::setDdreActivities: 
+12-05 16:17:56.463 28462 28462 I ForceDarkHelperStubImpl: setViewRootImplForceDark: false for tkm.vitamin.vpn.ui.MainActivity@8edc168, reason: AppDarkModeEnable
+12-05 16:17:56.475 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.475 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.475 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.475 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.475 28462 28462 D InputEventReceiver: Input log is disabled in InputEventReceiver.
+12-05 16:17:56.476 28462 28462 D EditorStubImpl: Type = 2, RectF = RectF(862.0, 840.0, 992.0, 970.0), mInsertionHandleData = [HandleData{mIsShow=false, mPosition=RectF(862.0, 840.0, 992.0, 970.0)}]
+12-05 16:17:56.476 28462 28462 D DecorViewImmersiveImpl: onAttachedToWindow. pkg: tkm.vitamin.vpn
+12-05 16:17:56.476 28462 28462 I ComputilityLevel: getComputilityLevel(): 4
+12-05 16:17:56.476 28462 28462 D DecorViewImmersiveImpl: tkm.vitamin.vpn.ui.MainActivity@8edc168 already set forced E2E by app
+12-05 16:17:56.477 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.477 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.477 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.477 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.490 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.490 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.491 28462 28462 D BufferQueueConsumer: [](id:6f2e00000003,api:0,p:-1,c:28462) connect: controlledByApp=false
+12-05 16:17:56.491 28462 28462 D BLASTBufferQueue: [VRI[MainActivity]#3](f:0,a:0) constructor()
+12-05 16:17:56.491 28462 28462 D BLASTBufferQueue: [VRI[MainActivity]#3](f:0,a:0) update width=1220 height=2712 format=-1 mTransformHint=0
+12-05 16:17:56.494 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.494 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.494 28462 28462 I ImeTracker: system_server:<redacted> onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-05 16:17:56.513 28462 32097 D HWUI    : [HWUI] Flag vulkan_enhance_pipeline_cache enabled
+12-05 16:17:56.513 28462 32097 D HWUI    : [HWUI] EnhanceVkPipelineCache is enabled
+12-05 16:17:56.513 28462 32097 D HWUI    : [HWUI] Flag ddre enabled
+12-05 16:17:56.523 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.523 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.673 28462 28462 D VRI[ActivationActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-05 16:17:56.673 28462 28462 I AutofillManager: onInvisibleForAutofill(): expiringResponse
+12-05 16:17:56.674 28462 28462 D EditorStubImpl: Type = 2, RectF = RectF(862.0, 840.0, 992.0, 970.0), mInsertionHandleData = [HandleData{mIsShow=false, mPosition=RectF(862.0, 840.0, 992.0, 970.0)}]
+12-05 16:17:56.674 28462 28462 D AutofillManager: view not autofillable - has multiline input type
+12-05 16:17:56.674 28462 28462 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@249e1f6
+12-05 16:17:56.675 28462 28462 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda16@8acf75
+12-05 16:17:56.675 28462 28462 D AutofillManager: view not autofillable - has multiline input type
+12-05 16:17:56.675 28462 28462 D EditorStubImpl: Type = 2, RectF = RectF(862.0, 840.0, 992.0, 970.0), mInsertionHandleData = [HandleData{mIsShow=false, mPosition=RectF(862.0, 840.0, 992.0, 970.0)}]
+12-05 16:17:56.675 28462 28462 D AutofillManager: view not autofillable - has multiline input type
+12-05 16:17:56.675 28462 28462 D DecorViewImmersiveImpl: onDetachedFromWindow
+12-05 16:17:56.680 28462 32097 W tkm.vitamin.vpn: Binder 0xb4000072b80e1900 destroyed after setInheritRt before being parceled.
+12-05 16:17:56.680 28462 32097 D HWUI    : endAllActiveAnimators on 0xb4000071980efc80 (RippleDrawable) with handle 0xb40000720811d5c0
+12-05 16:17:56.680 28462 28462 D ViewRootImpl: Skipping stats log for color mode
+12-05 16:17:56.687 28462 32044 D BLASTBufferQueue: [VRI[ActivationActivity]#2](f:0,a:2) destructor()
+12-05 16:17:56.687 28462 32044 D BufferQueueConsumer: [VRI[ActivationActivity]#2(BLAST Consumer)2](id:6f2e00000002,api:0,p:-1,c:28462) disconnect: caller 0
+12-05 16:17:56.690 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.690 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.706 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.706 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.706 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:56.706 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.167 32087 32415 D CompatChangeReporter: Compat change id reported: 270674727; UID 10689; state: ENABLED
+12-05 16:17:57.173 28462 32183 W JobInfo : Requested important-while-foreground flag for job0 is ignored and takes no effect
+12-05 16:17:57.173 28462 32183 D CompatChangeReporter: Compat change id reported: 311402873; UID 10689; state: ENABLED
+12-05 16:17:57.173 28462 32183 D CompatChangeReporter: Compat change id reported: 323349338; UID 10689; state: ENABLED
+12-05 16:17:57.184 28462 32183 W JobInfo : Requested important-while-foreground flag for job1 is ignored and takes no effect
+12-05 16:17:57.199 32087 32087 I WM-RemoteWorkerService: Binding to RemoteWorkerService
+12-05 16:17:57.430 28462 28462 D Activity: Activity = ActivityInfo{11ca2df tkm.vitamin.vpn.ui.MainActivity}, Resume onConfigurationChanged = {1.0 999mcc11mnc [ru_RU] ldltr sw375dp w375dp h834dp 520dpi nrml long hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1220, 2712) mAppBounds=Rect(0, 0 - 1220, 2712) mMaxBounds=Rect(0, 0 - 1220, 2712) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0 mInSplitScreen=false letterBoxed=false foScaled=false isSpecificEmbedded=false embeddingScale=1.0} as.75 s.2 fontWeightAdjustment=0/d/0 themeChanged=0 themeChangedFlags=0 display=0 extraData = Bundle[{}] screenType=0/0}
+12-05 16:17:57.442 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.442 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.442 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.458 28462 28462 D VRI[MainActivity]: vri.Setup new sync=wmsSync-VRI[MainActivity]#6
+12-05 16:17:57.461 28462 32097 D BLASTBufferQueue: [VRI[MainActivity]#3](f:0,a:1) acquireNextBufferLocked size=1220x2712 mFrameNumber=1 applyTransaction=true mTimestamp=1067861382329725(auto) mPendingTransactions.size=0 graphicBufferId=122243359178771 transform=0
+12-05 16:17:57.462 28462 28462 D VRI[MainActivity]: vri.reportDrawFinished 0 0 Rect(0, 0 - 1220, 2712)
+12-05 16:17:57.478 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.478 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.478 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.517 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.517 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.517 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.850 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.850 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.850 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.985 28462 28462 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-05 16:17:57.994 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.994 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.994 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:57.996 28462 28462 W tkm.vitamin.vpn: Binder 0xb4000072b80e4ae0 destroyed after setInheritRt before being parceled.
+12-05 16:17:57.996 28462 28462 D BLASTBufferQueue: [VRI[MainActivity]#3](f:0,a:1) destructor()
+12-05 16:17:57.996 28462 28462 D BufferQueueConsumer: [VRI[MainActivity]#3(BLAST Consumer)3](id:6f2e00000003,api:0,p:-1,c:28462) disconnect: caller 28462
+12-05 16:17:59.289 28462 28462 I ForceDarkHelperStubImpl: setViewRootImplForceDark: false for tkm.vitamin.vpn.ui.MainActivity@8edc168, reason: AppDarkModeEnable
+12-05 16:17:59.298 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.298 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.298 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.313 28462 28462 D Activity: Activity = ActivityInfo{11ca2df tkm.vitamin.vpn.ui.MainActivity}, Resume onConfigurationChanged = {1.0 999mcc11mnc [ru_RU] ldltr sw375dp w375dp h834dp 520dpi nrml long hdr widecg port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1220, 2712) mAppBounds=Rect(0, 0 - 1220, 2712) mMaxBounds=Rect(0, 0 - 1220, 2712) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0 mInSplitScreen=false letterBoxed=false foScaled=false isSpecificEmbedded=false embeddingScale=1.0} as.75 s.2 fontWeightAdjustment=0/d/0 themeChanged=0 themeChangedFlags=0 display=0 extraData = Bundle[{}] screenType=0/0}
+12-05 16:17:59.322 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.322 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.322 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.322 28462 28462 D BufferQueueConsumer: [](id:6f2e00000004,api:0,p:-1,c:28462) connect: controlledByApp=false
+12-05 16:17:59.322 28462 28462 D BLASTBufferQueue: [VRI[MainActivity]#4](f:0,a:0) constructor()
+12-05 16:17:59.322 28462 28462 D BLASTBufferQueue: [VRI[MainActivity]#4](f:0,a:0) update width=1220 height=2712 format=-1 mTransformHint=0
+12-05 16:17:59.323 28462 28462 D VRI[MainActivity]: vri.Setup new sync=wmsSync-VRI[MainActivity]#8
+12-05 16:17:59.328 28462 32097 D BLASTBufferQueue: [VRI[MainActivity]#4](f:0,a:1) acquireNextBufferLocked size=1220x2712 mFrameNumber=1 applyTransaction=true mTimestamp=1067863248686033(auto) mPendingTransactions.size=0 graphicBufferId=122243359178772 transform=0
+12-05 16:17:59.328 28462 28462 D VRI[MainActivity]: vri.reportDrawFinished 0 0 Rect(0, 0 - 1220, 2712)
+12-05 16:17:59.333 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.333 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.333 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.333 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.347 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.347 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.347 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.353 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 92
+12-05 16:17:59.354 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:59.361 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 6.38 ms.
+12-05 16:17:59.361 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 120
+12-05 16:17:59.361 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:59.365 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 3.28 ms.
+12-05 16:17:59.372 28462 28462 D ScrollerOptimizationManager: registerConfigChangedListener
+12-05 16:17:59.376 28462 28462 D ScrollerOptimizationManager: registerConfigChangedListener
+12-05 16:17:59.378 28462 28462 E ImeBackDispatcher: Ime callback not found. Ignoring unregisterReceivedCallback. callbackId: 63549473
+12-05 16:17:59.378 28462 28462 I HandWritingStubImpl: refreshLastKeyboardType: <redacted>
+12-05 16:17:59.378 28462 28462 I HandWritingStubImpl: getCurrentKeyboardType: <redacted>
+12-05 16:17:59.380 28462 28462 D VRI[MainActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:17:59.386 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 92
+12-05 16:17:59.386 28462 32097 I SKIA    : CreateGraphicsPipeline pipeline cache hit. elpased time: 0.19 ms.
+12-05 16:17:59.386 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 92
+12-05 16:17:59.387 28462 32097 I SKIA    : CreateGraphicsPipeline pipeline cache hit. elpased time: 0.12 ms.
+12-05 16:17:59.389 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 92
+12-05 16:17:59.389 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:59.392 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 2.79 ms.
+12-05 16:17:59.393 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 572
+12-05 16:17:59.394 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:59.409 28462 28462 D InsetsController: hide(ime(), fromIme=false)
+12-05 16:17:59.409 28462 28462 I ImeTracker: tkm.vitamin.vpn:4d543267: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-05 16:17:59.411 28462 32478 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-05 16:17:59.411 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 17.62 ms.
+12-05 16:17:59.412 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 200
+12-05 16:17:59.412 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:59.419 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 7.25 ms.
+12-05 16:17:59.420 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 92
+12-05 16:17:59.420 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:59.425 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 5.25 ms.
+12-05 16:17:59.426 28462 32097 E tkm.vitamin.vpn: legacy_receive_flag: 1
+12-05 16:17:59.427 28462 32097 D tkm.vitamin.vpn: /proc/perfmgr_sbe/sbe_ioctl not exists: No such file or directory
+12-05 16:17:59.427 28462 28462 I PowerHalWrapper: PowerHalWrapper.getInstance 
+12-05 16:17:59.427 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.428 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.428 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:17:59.556 28462  1909 D libEGL  : Post task 5
+12-05 16:17:59.556 28462 32289 D libEGL  : Run task 5
+12-05 16:17:59.693 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 120
+12-05 16:17:59.694 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:59.697 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 3.09 ms.
+12-05 16:17:59.743 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 92
+12-05 16:17:59.743 28462 32097 I SKIA    : CreateGraphicsPipeline pipeline cache hit. elpased time: 0.12 ms.
+12-05 16:17:59.895 28462  1916 D libEGL  : Post task 6
+12-05 16:17:59.895 28462 32289 D libEGL  : Run task 6
+12-05 16:17:59.936 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 632
+12-05 16:17:59.937 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:59.945 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 7.73 ms.
+12-05 16:17:59.945 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 252
+12-05 16:17:59.945 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:17:59.950 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 4.70 ms.
+12-05 16:18:00.137 28462  1921 D libEGL  : Post task 7
+12-05 16:18:00.137 28462 32289 D libEGL  : Run task 7
+12-05 16:18:07.187 28462 32093 I WM-WorkerWrapper: Work [ id=<uuid>, tags={ tkm.vitamin.vpn.group.SubscriptionScheduler$UpdateTask } ] was cancelled
+12-05 16:18:07.187 28462 32093 I WM-WorkerWrapper: java.util.concurrent.CancellationException: Task was cancelled.
+12-05 16:18:07.187 28462 32093 I WM-WorkerWrapper: 	at androidx.work.impl.utils.futures.AbstractFuture.cancellationExceptionWithCause(AbstractFuture.java:1184)
+12-05 16:18:07.187 28462 32093 I WM-WorkerWrapper: 	at androidx.work.impl.utils.futures.AbstractFuture.getDoneValue(AbstractFuture.java:514)
+12-05 16:18:07.187 28462 32093 I WM-WorkerWrapper: 	at androidx.work.impl.utils.futures.AbstractFuture.get(AbstractFuture.java:475)
+12-05 16:18:07.187 28462 32093 I WM-WorkerWrapper: 	at androidx.work.impl.WorkerWrapper$2.run(WorkerWrapper.java:317)
+12-05 16:18:07.187 28462 32093 I WM-WorkerWrapper: 	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+12-05 16:18:07.187 28462 32093 I WM-WorkerWrapper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-05 16:18:07.187 28462 32093 I WM-WorkerWrapper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-05 16:18:07.187 28462 32093 I WM-WorkerWrapper: 	at java.lang.Thread.run(Thread.java:1571)
+12-05 16:18:07.199 28462 32093 I WM-WorkerWrapper: Work [ id=<uuid>, tags={ tkm.vitamin.vpn.group.SubscriptionScheduler$QueueTask } ] was cancelled
+12-05 16:18:07.199 28462 32093 I WM-WorkerWrapper: java.util.concurrent.CancellationException: Task was cancelled.
+12-05 16:18:07.199 28462 32093 I WM-WorkerWrapper: 	at androidx.work.impl.utils.futures.AbstractFuture.cancellationExceptionWithCause(AbstractFuture.java:1184)
+12-05 16:18:07.199 28462 32093 I WM-WorkerWrapper: 	at androidx.work.impl.utils.futures.AbstractFuture.getDoneValue(AbstractFuture.java:514)
+12-05 16:18:07.199 28462 32093 I WM-WorkerWrapper: 	at androidx.work.impl.utils.futures.AbstractFuture.get(AbstractFuture.java:475)
+12-05 16:18:07.199 28462 32093 I WM-WorkerWrapper: 	at androidx.work.impl.WorkerWrapper$2.run(WorkerWrapper.java:317)
+12-05 16:18:07.199 28462 32093 I WM-WorkerWrapper: 	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+12-05 16:18:07.199 28462 32093 I WM-WorkerWrapper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-05 16:18:07.199 28462 32093 I WM-WorkerWrapper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-05 16:18:07.199 28462 32093 I WM-WorkerWrapper: 	at java.lang.Thread.run(Thread.java:1571)
+12-05 16:18:10.330 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 92
+12-05 16:18:10.331 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:18:10.334 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 2.17 ms.
+12-05 16:18:10.334 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 208
+12-05 16:18:10.334 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:18:10.342 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 7.00 ms.
+12-05 16:18:10.342 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 152
+12-05 16:18:10.343 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:18:10.347 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 4.40 ms.
+12-05 16:18:10.532 28462  2067 D libEGL  : Post task 8
+12-05 16:18:10.532 28462 32289 D libEGL  : Run task 8
+12-05 16:18:15.113 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067879030, downTime=1067879030, phoneEventTime=1796476695109 } moveCount:0
+12-05 16:18:15.114 28462 28462 D VRI[MainActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:18:15.168 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 192
+12-05 16:18:15.169 28462 32478 I PowerHalMgrImpl: hdl:824292, pid:28462 
+12-05 16:18:15.169 28462 32097 I SKIA    : CreateGraphicsPipeline pipeline cache hit. elpased time: 0.24 ms.
+12-05 16:18:15.204 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067879122, downTime=1067879030, phoneEventTime=1796476695202 } moveCount:9
+12-05 16:18:15.204 28462 28462 D SplineOverScroller: mFlingDuration: 2698,mFlingDistance: 7673.953125,mVelocity: 16549
+12-05 16:18:15.204 28462 28462 I ScrollIdentify: on fling
+12-05 16:18:15.778 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067879697, downTime=1067879697, phoneEventTime=1796476695776 } moveCount:0
+12-05 16:18:15.779 28462 28462 D VRI[MainActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:18:15.780 28462 28462 E SplineOverScroller: unnecessary adjustClockInNanos, timeInNanos = 1067879700704188
+12-05 16:18:15.824 28462 32478 I PowerHalMgrImpl: hdl:824299, pid:28462 
+12-05 16:18:15.843 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067879761, downTime=1067879697, phoneEventTime=1796476695841 } moveCount:5
+12-05 16:18:15.843 28462 28462 D SplineOverScroller: mFlingDuration: 2722,mFlingDistance: 8075.8134765625,mVelocity: 17413
+12-05 16:18:15.843 28462 28462 I ScrollIdentify: on fling
+12-05 16:18:16.459 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067880378, downTime=1067880378, phoneEventTime=1796476696458 } moveCount:0
+12-05 16:18:16.459 28462 28462 D VRI[MainActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:18:16.460 28462 28462 E SplineOverScroller: unnecessary adjustClockInNanos, timeInNanos = 1067880380849418
+12-05 16:18:16.515 28462 32478 I PowerHalMgrImpl: hdl:824306, pid:28462 
+12-05 16:18:16.536 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067880455, downTime=1067880378, phoneEventTime=1796476696534 } moveCount:7
+12-05 16:18:16.536 28462 28462 D SplineOverScroller: mFlingDuration: 2686,mFlingDistance: 7470.232421875,mVelocity: 16111
+12-05 16:18:16.536 28462 28462 I ScrollIdentify: on fling
+12-05 16:18:16.772 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 168
+12-05 16:18:16.774 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:18:16.785 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 10.35 ms.
+12-05 16:18:16.974 28462  2086 D libEGL  : Post task 9
+12-05 16:18:16.975 28462 32289 D libEGL  : Run task 9
+12-05 16:18:17.543 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067881461, downTime=1067881461, phoneEventTime=1796476697540 } moveCount:0
+12-05 16:18:17.543 28462 28462 D VRI[MainActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:18:17.587 28462 32478 I PowerHalMgrImpl: hdl:824315, pid:28462 
+12-05 16:18:17.614 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067881531, downTime=1067881461, phoneEventTime=1796476697610 } moveCount:6
+12-05 16:18:17.615 28462 28462 D SplineOverScroller: mFlingDuration: 2429,mFlingDistance: 4293.48828125,mVelocity: -9281
+12-05 16:18:17.615 28462 28462 I ScrollIdentify: on fling
+12-05 16:18:17.965 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067881884, downTime=1067881884, phoneEventTime=1796476697963 } moveCount:0
+12-05 16:18:17.965 28462 28462 D VRI[MainActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:18:17.966 28462 28462 E SplineOverScroller: unnecessary adjustClockInNanos, timeInNanos = 1067881887366111
+12-05 16:18:18.003 28462 32478 I PowerHalMgrImpl: hdl:824322, pid:28462 
+12-05 16:18:18.023 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067881942, downTime=1067881884, phoneEventTime=1796476698021 } moveCount:6
+12-05 16:18:18.024 28462 28462 D OverScroller: originVelocityY = -8485, wheelVelocity = -6136, temp = 1777.6588411803855
+12-05 16:18:18.024 28462 28462 D SplineOverScroller: mFlingDuration: 2387,mFlingDistance: 3923.255615234375,mVelocity: -8485
+12-05 16:18:18.024 28462 28462 I ScrollIdentify: on fling
+12-05 16:18:18.254 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067882171, downTime=1067882171, phoneEventTime=1796476698250 } moveCount:0
+12-05 16:18:18.255 28462 28462 D VRI[MainActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:18:18.255 28462 28462 E SplineOverScroller: unnecessary adjustClockInNanos, timeInNanos = 1067882176630342
+12-05 16:18:18.280 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067882199, downTime=1067882171, phoneEventTime=1796476698278 } moveCount:3
+12-05 16:18:18.280 28462 28462 D OverScroller: originVelocityY = -14332, wheelVelocity = -7565, temp = 2407.12788461862
+12-05 16:18:18.280 28462 28462 D SplineOverScroller: mFlingDuration: 2631,mFlingDistance: 6642.79052734375,mVelocity: -14332
+12-05 16:18:18.280 28462 28462 I ScrollIdentify: on fling
+12-05 16:18:18.520 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067882435, downTime=1067882435, phoneEventTime=1796476698514 } moveCount:0
+12-05 16:18:18.521 28462 28462 D VRI[MainActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:18:18.521 28462 28462 E SplineOverScroller: unnecessary adjustClockInNanos, timeInNanos = 1067882442438111
+12-05 16:18:18.552 28462 32478 I PowerHalMgrImpl: hdl:824335, pid:28462 
+12-05 16:18:18.567 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067882486, downTime=1067882435, phoneEventTime=1796476698566 } moveCount:5
+12-05 16:18:18.567 28462 28462 D OverScroller: originVelocityY = -5556, wheelVelocity = -14498, temp = 5961.503674616862
+12-05 16:18:18.567 28462 28462 D SplineOverScroller: mFlingDuration: 2190,mFlingDistance: 2560.93017578125,mVelocity: -5556
+12-05 16:18:18.568 28462 28462 I ScrollIdentify: on fling
+12-05 16:18:19.301 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067883218, downTime=1067883218, phoneEventTime=1796476699297 } moveCount:0
+12-05 16:18:19.301 28462 28462 D VRI[MainActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:18:19.368 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067883287, downTime=1067883218, phoneEventTime=1796476699366 } moveCount:0
+12-05 16:18:19.396 28462 28462 D ScrollerOptimizationManager: registerConfigChangedListener
+12-05 16:18:19.432 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:19.432 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:19.432 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:19.432 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:19.469 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 192
+12-05 16:18:19.469 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:18:19.475 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 5.27 ms.
+12-05 16:18:19.476 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 120
+12-05 16:18:19.476 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:18:19.479 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 2.86 ms.
+12-05 16:18:19.589 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 136
+12-05 16:18:19.590 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:18:19.594 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 4.17 ms.
+12-05 16:18:19.608 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 120
+12-05 16:18:19.609 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:18:19.612 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 3.32 ms.
+12-05 16:18:19.670 28462  2093 D libEGL  : Post task 10
+12-05 16:18:19.671 28462 32289 D libEGL  : Run task 10
+12-05 16:18:23.253 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:23.253 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:23.253 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:26.902 28462 28462 I HandWritingStubImpl: refreshLastKeyboardType: <redacted>
+12-05 16:18:26.902 28462 28462 I HandWritingStubImpl: getCurrentKeyboardType: <redacted>
+12-05 16:18:26.905 28462 28462 D InsetsController: hide(ime(), fromIme=false)
+12-05 16:18:26.905 28462 28462 I ImeTracker: tkm.vitamin.vpn:443e8b32: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-05 16:18:26.935 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:26.936 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:26.936 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:27.184 28462 32183 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=<uuid>, tags={ tkm.vitamin.vpn.group.SubscriptionScheduler$QueueTask } ]
+12-05 16:18:27.218 28462 32141 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=<uuid>, tags={ tkm.vitamin.vpn.group.SubscriptionScheduler$UpdateTask } ]
+12-05 16:18:27.724 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067891641, downTime=1067891641, phoneEventTime=1796476707720 } moveCount:0
+12-05 16:18:27.725 28462 28462 D VRI[MainActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:18:27.787 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067891704, downTime=1067891641, phoneEventTime=1796476707783 } moveCount:3
+12-05 16:18:27.810 28462 28462 D ScrollerOptimizationManager: registerConfigChangedListener
+12-05 16:18:27.862 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:27.863 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:27.863 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:27.863 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:28.359 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 112
+12-05 16:18:28.360 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:18:28.367 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 5.71 ms.
+12-05 16:18:28.563 28462  2170 D libEGL  : Post task 11
+12-05 16:18:28.564 28462 32289 D libEGL  : Run task 11
+12-05 16:18:29.021 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=1067892939, downTime=1067892939, phoneEventTime=1796476709018 } moveCount:0
+12-05 16:18:29.022 28462 28462 D VRI[MainActivity]: getMiuiFreeformStackInfo mTmpFrames.miuiFreeFormStackInfo: null
+12-05 16:18:29.087 28462 28462 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'tkm.vitamin.vpn/tkm.vitamin.vpn.ui.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=1067893004, downTime=1067892939, phoneEventTime=1796476709083 } moveCount:0
+12-05 16:18:29.102 28462 32097 I HWUI    : get: no pipeline info entry found for key of size 124
+12-05 16:18:29.108 28462 32097 W SKIA    : CreateGraphicsPipeline shader cache missed.
+12-05 16:18:29.133 28462 32097 W SKIA    : CreateGraphicsPipeline pipeline cache missed. elpased time: 23.80 ms.
+12-05 16:18:29.137 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:29.137 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:29.137 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+12-05 16:18:29.137 28462 28462 W InsetsSource: Has no intersection or mTmpFrame.height(), return Insets.NONE mTmpFrame.height() =0 hasIntersection =false
+
